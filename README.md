@@ -5,7 +5,7 @@ Free and legal APIs for Bangladeshi developers - weather, prayer times, cricket,
 [![License: MIT](https://img.shields.io/github/license/istiakrahman15/bangladesh-free-apis?style=flat-square&color=yellow)](LICENSE)
 [![GitHub Stars](https://img.shields.io/github/stars/istiakrahman15/bangladesh-free-apis?style=flat-square&logo=github)](https://github.com/istiakrahman15/bangladesh-free-apis/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/istiakrahman15/bangladesh-free-apis?style=flat-square&logo=github)](https://github.com/istiakrahman15/bangladesh-free-apis/network/members)
-[![APIs](https://img.shields.io/badge/APIs-129-blue?style=flat-square)](apis.json)
+[![APIs](https://img.shields.io/badge/APIs-135-blue?style=flat-square)](apis.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 [![Last Commit](https://img.shields.io/github/last-commit/istiakrahman15/bangladesh-free-apis?style=flat-square)](https://github.com/istiakrahman15/bangladesh-free-apis/commits/main)
 [![Support Me](https://img.shields.io/badge/Support-Me-FF6B35?style=flat-square&logo=heart&logoColor=white)](https://www.supportkori.com/istiakrahman15)
@@ -84,6 +84,7 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [OpenWeatherMap](https://openweathermap.org/api) | Current weather, 5 day forecast and air quality worldwide (weather dashboard) | apiKey | Yes | Unknown | Free tier, 60 calls per minute |
 | [wttr.in](https://wttr.in/:help) | Weather in your terminal and as JSON, no signup (quick weather check) | No | Yes | Yes | Free |
 | [NASA POWER](https://power.larc.nasa.gov/docs/) | Global solar and weather data for energy and agriculture (solar and farming apps in Bangladesh) | No | Yes | Yes | Free |
+| [Sunrise-Sunset](https://sunrise-sunset.org/api) | Sunrise, sunset, twilight, golden hour and moon data for any latitude and longitude (photography and prayer planning app) | No | Yes | Yes | Free, no signup, no key, attribution required |
 
 ## 3. Prayer Times and Islamic
 
@@ -149,6 +150,7 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [Wiktionary](https://en.wiktionary.org/w/api.php) | Collaborative dictionary data from Wiktionary (dictionary and language app) | No | Yes | Yes | Free |
 | [Open Trivia](https://opentdb.com/api_config.php) | Trivia questions for quizzes and games (quiz app) | No | Yes | Unknown | Free |
 | [SlashYear](https://slashyear.com/api) | Dated historical events as JSON, each quoted from a cited Wikipedia revision (history app) | No | Yes | Yes | Free |
+| [Advice Slip](https://api.adviceslip.com) | Random short advice slips, with by-id lookup and keyword search (motivation widget and bot) | No | Yes | Unknown | Free, no key |
 
 ## 9. Development and Testing
 
@@ -162,6 +164,8 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [DummyJSON](https://dummyjson.com/) | Fake REST API with products, users, posts, comments and todos (app prototyping) | No | Yes | Yes | Free |
 | [APIs.guru](https://apis.guru/api-doc/) | Wikipedia for web APIs, OpenAPI specs for public APIs (find API specs) | No | Yes | Unknown | Free |
 | [Cat Facts](https://catfact.ninja/) | Random cat facts as JSON (fun test data) | No | Yes | Yes | Free |
+| [Agify](https://agify.io) | Predicts the likely age for a first name, with sample size (demo and learning app, not a fact about a person) | No | Yes | Yes | Free, 100 requests per day, no key |
+| [JokeAPI](https://v2.jokeapi.dev) | Programming, pun and misc jokes with categories, safe mode and content filters (fun bot and widget) | No | Yes | Yes | Free, no key, 120 requests per minute |
 
 ## 10. Images and Media
 
@@ -173,6 +177,7 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [Lorem Picsum](https://picsum.photos/) | Placeholder images from Unsplash (design mockups) | No | Yes | Unknown | Free |
 | [PokeAPI](https://pokeapi.co) | Pokemon species, moves and stats (fun game app) | No | Yes | Unknown | Free, fair use, cache responses |
 | [The Met Collection API](https://metmuseum.github.io/) | 470,000 plus artworks, search and object records with public-domain images (art and gallery app) | No | Yes | Yes | Free, no key, CC0, 80 requests per second |
+| [Dog CEO](https://dog.ceo/dog-api/) | Random dog photos by breed and sub-breed, 20,000 plus images (fun image app) | No | Yes | Yes | Free, no key |
 
 ## 11. AI and Machine Learning
 
@@ -258,6 +263,7 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [FreeToGame](https://www.freetogame.com/api-doc) | Free to play games database with details and links (free games list) | No | Yes | Yes | Free, no key, under 10 requests per second |
 | [MusicBrainz](https://musicbrainz.org/doc/Development/XML_Web_Service/Version_2) | Open music encyclopedia: artists, releases and recordings (music app) | No | Yes | Unknown | Free, no key, 1 request per second, User-Agent header required |
 | [Deezer](https://developers.deezer.com/api) | Music catalog: tracks, albums, artists and playlists (music player app) | OAuth | Yes | Unknown | Free, public catalog reads need no key, OAuth only for user data |
+| [Rick and Morty](https://rickandmortyapi.com) | Characters, locations and episodes from Rick and Morty, with images (fan and learning app) | No | Yes | Yes | Free, no key |
 
 ## 21. Space, Science and Health
 
