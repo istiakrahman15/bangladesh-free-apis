@@ -123,6 +123,17 @@
     },
     {
       "auth": "No",
+      "bangladesh_relevant": false,
+      "category": "Weather",
+      "cors": "Yes",
+      "description": "Sunrise, sunset, twilight, golden hour and moon data for any latitude and longitude (photography and prayer planning app)",
+      "free_tier": "Free, no signup, no key, attribution required",
+      "https": true,
+      "name": "Sunrise-Sunset",
+      "url": "https://sunrise-sunset.org/api"
+    },
+    {
+      "auth": "No",
       "bangladesh_relevant": true,
       "category": "Prayer Times and Islamic",
       "cors": "Yes",
@@ -509,6 +520,17 @@
     {
       "auth": "No",
       "bangladesh_relevant": false,
+      "category": "Learning and Books",
+      "cors": "Unknown",
+      "description": "Random short advice slips, with by-id lookup and keyword search (motivation widget and bot)",
+      "free_tier": "Free, no key",
+      "https": true,
+      "name": "Advice Slip",
+      "url": "https://api.adviceslip.com"
+    },
+    {
+      "auth": "No",
+      "bangladesh_relevant": false,
       "category": "Development and Testing",
       "cors": "Yes",
       "description": "Fake REST API for testing and prototyping: posts, comments, todos and users (frontend practice)",
@@ -595,6 +617,28 @@
       "url": "https://randomuser.me/"
     },
     {
+      "auth": "No",
+      "bangladesh_relevant": false,
+      "category": "Development and Testing",
+      "cors": "Yes",
+      "description": "Predicts the likely age for a first name, with sample size (demo and learning app, not a fact about a person)",
+      "free_tier": "Free, 100 requests per day, no key",
+      "https": true,
+      "name": "Agify",
+      "url": "https://agify.io"
+    },
+    {
+      "auth": "No",
+      "bangladesh_relevant": false,
+      "category": "Development and Testing",
+      "cors": "Yes",
+      "description": "Programming, pun and misc jokes with categories, safe mode and content filters (fun bot and widget)",
+      "free_tier": "Free, no key, 120 requests per minute",
+      "https": true,
+      "name": "JokeAPI",
+      "url": "https://v2.jokeapi.dev"
+    },
+    {
       "auth": "OAuth",
       "bangladesh_relevant": false,
       "category": "Images and Media",
@@ -659,6 +703,17 @@
       "https": true,
       "name": "The Met Collection API",
       "url": "https://metmuseum.github.io/"
+    },
+    {
+      "auth": "No",
+      "bangladesh_relevant": false,
+      "category": "Images and Media",
+      "cors": "Yes",
+      "description": "Random dog photos by breed and sub-breed, 20,000 plus images (fun image app)",
+      "free_tier": "Free, no key",
+      "https": true,
+      "name": "Dog CEO",
+      "url": "https://dog.ceo/dog-api/"
     },
     {
       "auth": "apiKey",
@@ -1048,6 +1103,17 @@
     {
       "auth": "No",
       "bangladesh_relevant": false,
+      "category": "Anime, Games and Music",
+      "cors": "Yes",
+      "description": "Characters, locations and episodes from Rick and Morty, with images (fan and learning app)",
+      "free_tier": "Free, no key",
+      "https": true,
+      "name": "Rick and Morty",
+      "url": "https://rickandmortyapi.com"
+    },
+    {
+      "auth": "No",
+      "bangladesh_relevant": false,
       "category": "Space, Science and Health",
       "cors": "Unknown",
       "description": "Rocket launches, missions and spaceflight events (space launch tracker)",
@@ -1422,5 +1488,5 @@
   ],
   "description": "Free and legal APIs for Bangladeshi developers - weather, prayer times, cricket, football, currency, news, geography, education and more. No key needed for many, free tier for the rest.",
   "name": "bangladesh-free-apis",
-  "total": 129
+  "total": 135
 }
