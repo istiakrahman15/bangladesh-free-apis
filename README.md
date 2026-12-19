@@ -5,7 +5,7 @@ Free and legal APIs for Bangladeshi developers - weather, prayer times, cricket,
 [![License: MIT](https://img.shields.io/github/license/istiakrahman15/bangladesh-free-apis?style=flat-square&color=yellow)](LICENSE)
 [![GitHub Stars](https://img.shields.io/github/stars/istiakrahman15/bangladesh-free-apis?style=flat-square&logo=github)](https://github.com/istiakrahman15/bangladesh-free-apis/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/istiakrahman15/bangladesh-free-apis?style=flat-square&logo=github)](https://github.com/istiakrahman15/bangladesh-free-apis/network/members)
-[![APIs](https://img.shields.io/badge/APIs-135-blue?style=flat-square)](apis.json)
+[![APIs](https://img.shields.io/badge/APIs-141-blue?style=flat-square)](apis.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 [![Last Commit](https://img.shields.io/github/last-commit/istiakrahman15/bangladesh-free-apis?style=flat-square)](https://github.com/istiakrahman15/bangladesh-free-apis/commits/main)
 [![Support Me](https://img.shields.io/badge/Support-Me-FF6B35?style=flat-square&logo=heart&logoColor=white)](https://www.supportkori.com/istiakrahman15)
@@ -151,6 +151,11 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [Open Trivia](https://opentdb.com/api_config.php) | Trivia questions for quizzes and games (quiz app) | No | Yes | Unknown | Free |
 | [SlashYear](https://slashyear.com/api) | Dated historical events as JSON, each quoted from a cited Wikipedia revision (history app) | No | Yes | Yes | Free |
 | [Advice Slip](https://api.adviceslip.com) | Random short advice slips, with by-id lookup and keyword search (motivation widget and bot) | No | Yes | Unknown | Free, no key |
+| [Crossref REST API](https://www.crossref.org/documentation/retrieve-metadata/rest-api/access-and-authentication) | Search scholarly works and look up DOI metadata: title, authors, journal and references (research and citation app) | No | Yes | Unknown | Free, no key, public pool 5 DOI lookups and 1 query per second, add mailto email for polite pool 10 and 3 per second |
+| [OpenAlex API](https://help.openalex.org/api/llm-quick-reference/) | Scholarly works, authors, institutions and topics graph with open access status (research discovery app) | apiKey | Yes | Unknown | Free key gives 1 USD of usage per day, single record lookups free, 30 requests per second with key |
+| [Semantic Scholar API](https://www.semanticscholar.org/product/api) | Paper search, citations, references and AI TLDR summaries for 200M plus papers (paper recommendation app) | No | Yes | Unknown | Free, no key uses shared pool that may throttle, free key introductory limit 1 request per second |
+| [arXiv API](https://info.arxiv.org/help/api/index.html) | Search physics, maths and computer science preprints by title, author and category, Atom XML (latest AI paper tracker) | No | Yes | Unknown | Free, no key, maximum 1 request every 3 seconds on a single connection |
+| [Europe PMC API](https://europepmc.org/RestfulWebService) | Life science papers, abstracts, open access full text, citations and preprints (health research app) | No | Yes | Yes | Free, no key, about 10 requests per second per IP |
 
 ## 9. Development and Testing
 
@@ -178,6 +183,7 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [PokeAPI](https://pokeapi.co) | Pokemon species, moves and stats (fun game app) | No | Yes | Unknown | Free, fair use, cache responses |
 | [The Met Collection API](https://metmuseum.github.io/) | 470,000 plus artworks, search and object records with public-domain images (art and gallery app) | No | Yes | Yes | Free, no key, CC0, 80 requests per second |
 | [Dog CEO](https://dog.ceo/dog-api/) | Random dog photos by breed and sub-breed, 20,000 plus images (fun image app) | No | Yes | Yes | Free, no key |
+| [Openverse API](https://api.openverse.org/v1/) | Search openly licensed images and audio with licence and attribution fields (free media picker for websites) | No | Yes | Unknown | Free anonymous, about 20 requests per minute and 200 per day, free registration raises limits, respect each licence |
 
 ## 11. AI and Machine Learning
 
