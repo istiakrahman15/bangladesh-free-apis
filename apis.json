@@ -1484,9 +1484,75 @@
       "https": true,
       "name": "OCR.space API",
       "url": "https://ocr.space"
+    },
+    {
+      "auth": "No",
+      "bangladesh_relevant": false,
+      "category": "Learning and Books",
+      "cors": "Unknown",
+      "description": "Search scholarly works and look up DOI metadata: title, authors, journal and references (research and citation app)",
+      "free_tier": "Free, no key, public pool 5 DOI lookups and 1 query per second, add mailto email for polite pool 10 and 3 per second",
+      "https": true,
+      "name": "Crossref REST API",
+      "url": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/access-and-authentication"
+    },
+    {
+      "auth": "apiKey",
+      "bangladesh_relevant": false,
+      "category": "Learning and Books",
+      "cors": "Unknown",
+      "description": "Scholarly works, authors, institutions and topics graph with open access status (research discovery app)",
+      "free_tier": "Free key gives 1 USD of usage per day, single record lookups free, 30 requests per second with key",
+      "https": true,
+      "name": "OpenAlex API",
+      "url": "https://help.openalex.org/api/llm-quick-reference/"
+    },
+    {
+      "auth": "No",
+      "bangladesh_relevant": false,
+      "category": "Learning and Books",
+      "cors": "Unknown",
+      "description": "Paper search, citations, references and AI TLDR summaries for 200M plus papers (paper recommendation app)",
+      "free_tier": "Free, no key uses shared pool that may throttle, free key introductory limit 1 request per second",
+      "https": true,
+      "name": "Semantic Scholar API",
+      "url": "https://www.semanticscholar.org/product/api"
+    },
+    {
+      "auth": "No",
+      "bangladesh_relevant": false,
+      "category": "Learning and Books",
+      "cors": "Unknown",
+      "description": "Search physics, maths and computer science preprints by title, author and category, Atom XML (latest AI paper tracker)",
+      "free_tier": "Free, no key, maximum 1 request every 3 seconds on a single connection",
+      "https": true,
+      "name": "arXiv API",
+      "url": "https://info.arxiv.org/help/api/index.html"
+    },
+    {
+      "auth": "No",
+      "bangladesh_relevant": false,
+      "category": "Learning and Books",
+      "cors": "Yes",
+      "description": "Life science papers, abstracts, open access full text, citations and preprints (health research app)",
+      "free_tier": "Free, no key, about 10 requests per second per IP",
+      "https": true,
+      "name": "Europe PMC API",
+      "url": "https://europepmc.org/RestfulWebService"
+    },
+    {
+      "auth": "No",
+      "bangladesh_relevant": false,
+      "category": "Images and Media",
+      "cors": "Unknown",
+      "description": "Search openly licensed images and audio with licence and attribution fields (free media picker for websites)",
+      "free_tier": "Free anonymous, about 20 requests per minute and 200 per day, free registration raises limits, respect each licence",
+      "https": true,
+      "name": "Openverse API",
+      "url": "https://api.openverse.org/v1/"
     }
   ],
   "description": "Free and legal APIs for Bangladeshi developers - weather, prayer times, cricket, football, currency, news, geography, education and more. No key needed for many, free tier for the rest.",
   "name": "bangladesh-free-apis",
-  "total": 135
+  "total": 141
 }
