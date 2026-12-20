@@ -6,6 +6,8 @@ Checks:
 - every entry has the required fields and names are unique
   (urls may repeat: two entries can share one docs page)
 - auth / cors values come from the documented set, urls are http(s)
+- https flag matches the url scheme, text fields are non-empty,
+  names are unique ignoring case, categories match README headings
 - every API name in apis.json appears in README.md and the README
   badge count matches total
 
@@ -39,10 +41,15 @@ def main():
         for field in REQUIRED:
             if field not in api:
                 errors.append(f"{name}: missing field {field}")
-        if name in names:
-            errors.append(f"{name}: duplicate name")
-        names.add(name)
         url = api.get("url", "")
+        if name.lower() in names:
+            errors.append(f"{name}: duplicate name")
+        names.add(name.lower())
+        for field in ("description", "free_tier", "category"):
+            if not str(api.get(field, "")).strip():
+                errors.append(f"{name}: {field} is empty")
+        if api.get("https") is not url.startswith("https://"):
+            errors.append(f"{name}: https flag {api.get('https')!r} does not match url {url}")
         if not url.startswith(("https://", "http://")):
             errors.append(f"{name}: url is not http(s): {url}")
         if api.get("auth") not in AUTH_VALUES:
@@ -50,6 +57,10 @@ def main():
         if api.get("cors") not in CORS_VALUES:
             errors.append(f"{name}: cors {api.get('cors')!r} not in {sorted(CORS_VALUES)}")
     readme = open(os.path.join(ROOT, "README.md"), encoding="utf-8").read()
+    headings = set(re.findall(r"^## \d+\. (.+)$", readme, re.M))
+    for api in apis:
+        if api.get("category") not in headings:
+            errors.append(f"{api.get('name')}: category {api.get('category')!r} has no README heading")
     for api in apis:
         if f"[{api['name']}](" not in readme:
             errors.append(f"{api['name']}: in apis.json but not linked in README.md")
