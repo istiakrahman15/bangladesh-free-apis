@@ -5,7 +5,7 @@ Free and legal APIs for Bangladeshi developers - weather, prayer times, cricket,
 [![License: MIT](https://img.shields.io/github/license/istiakrahman15/bangladesh-free-apis?style=flat-square&color=yellow)](LICENSE)
 [![GitHub Stars](https://img.shields.io/github/stars/istiakrahman15/bangladesh-free-apis?style=flat-square&logo=github)](https://github.com/istiakrahman15/bangladesh-free-apis/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/istiakrahman15/bangladesh-free-apis?style=flat-square&logo=github)](https://github.com/istiakrahman15/bangladesh-free-apis/network/members)
-[![APIs](https://img.shields.io/badge/APIs-147-blue?style=flat-square)](apis.json)
+[![APIs](https://img.shields.io/badge/APIs-153-blue?style=flat-square)](apis.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 [![Last Commit](https://img.shields.io/github/last-commit/istiakrahman15/bangladesh-free-apis?style=flat-square)](https://github.com/istiakrahman15/bangladesh-free-apis/commits/main)
 [![Support Me](https://img.shields.io/badge/Support-Me-FF6B35?style=flat-square&logo=heart&logoColor=white)](https://www.supportkori.com/istiakrahman15)
@@ -159,6 +159,11 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [Internet Archive API](https://archive.org/developers/) | Search millions of free books, audio, video and archived web pages by title, creator and collection (digital library app) | No | Yes | Unknown | Free, no key for most read endpoints, be gentle, heavy crawling is blocked, each item has its own licence |
 | [Library of Congress API](https://www.loc.gov/apis/) | Library of Congress collections as JSON: books, photos, maps, manuscripts and newspapers (history research app) | No | Yes | Unknown | Free, no key for most endpoints, rate limits apply |
 | [HathiTrust Bibliographic API](https://www.hathitrust.org/member-libraries/resources-for-librarians/data-resources/bibliographic-api/) | Look up digitised book records and rights status by OCLC, LCCN, ISBN or HathiTrust id (library catalogue app) | No | Yes | Unknown | Free, no key, identifier lookup only, not keyword search |
+| [Wikidata API](https://www.wikidata.org/wiki/Wikidata:REST_API) | Structured knowledge graph data for people, places and things, with SPARQL queries (knowledge graph app) | No | Yes | Unknown | Free, no key, send a descriptive User-Agent, query timeouts apply |
+| [ROR API](https://ror.readme.io/docs/rest-api) | Research organisation registry: search universities and institutes and get stable ROR ids (institution lookup app) | No | Yes | Unknown | Free, no key or registration, 2000 requests per 5 minutes per IP |
+| [DataCite REST API](https://support.datacite.org/docs/api) | DOI metadata for research datasets, software and preprints (dataset search app) | No | Yes | Unknown | Free, no key or registration for reads |
+| [Unpaywall API](https://unpaywall.org/products/api) | Find a legal open access copy of a paper by DOI (free paper finder app) | No | Yes | Yes | Free, no key, email query parameter required, stay under 100000 calls per day |
+| [DOAJ API](https://doaj.org/api-docs) | Directory of open access journals and articles search (open access journal finder) | No | Yes | Unknown | Free, no key for search reads |
 
 ## 9. Development and Testing
 
@@ -283,6 +288,7 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [GBIF API](https://techdocs.gbif.org/en/openapi/) | Species occurrence records, taxonomy matching and distribution data from museums worldwide (biodiversity app) | No | Yes | Unknown | Free, no key for reads, publishing needs an account, rapid search queries may be rate limited, check each dataset licence |
 | [iNaturalist API](https://api.inaturalist.org/v1/docs/) | Citizen-science species observations with photos, locations and identifications (wildlife spotting app) | No | Yes | Yes | Free, no key for public reads, keep under 60 requests per minute and 10000 per day, writing needs OAuth |
 | [OBIS API](https://api.obis.org/) | Marine species occurrence records with dataset provenance from ocean observations (marine life app) | No | Yes | Unknown | Free, no key for reads, respect dataset licences |
+| [Open Notify API](http://open-notify.org/Open-Notify-API/) | Live International Space Station position and people currently in space (ISS tracker app) | No | No | Yes | Free, no key |
 | [USGS Earthquake Hazards Program](https://earthquake.usgs.gov/fdsnws/event/1/) | Real time and historical earthquake data worldwide (earthquake alerts) | No | Yes | Unknown | Free, no key, 20,000 results per query maximum |
 | [OpenFDA](https://open.fda.gov) | US FDA data on drugs, devices and food recalls (health research app) | apiKey | Yes | Unknown | Free, no key: 1,000 requests per day, free key: 120,000 per day |
 
