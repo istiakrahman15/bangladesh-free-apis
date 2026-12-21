@@ -1,0 +1,92 @@
+#!/usr/bin/env python3
+"""Tests for validate_apis.py. Run: python3 -m unittest scripts.test_validate_apis
+or directly: python3 scripts/test_validate_apis.py"""
+import copy
+import json
+import os
+import sys
+import tempfile
+import unittest
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import validate_apis
+
+API = {
+    "name": "Example API",
+    "description": "Example data (example app)",
+    "auth": "No",
+    "https": True,
+    "cors": "Unknown",
+    "category": "Weather",
+    "bangladesh_relevant": False,
+    "free_tier": "Free, no key",
+    "url": "https://example.com/api",
+}
+README = """# APIs
+
+[![APIs](https://img.shields.io/badge/APIs-{total}-blue?style=flat-square)](apis.json)
+
+## 1. Weather
+
+| API | Description | Auth | HTTPS | CORS | Free tier |
+| --- | --- | --- | --- | --- | --- |
+{rows}
+"""
+
+
+def write_repo(root, apis, total=None, badge=None):
+    total = len(apis) if total is None else total
+    badge = len(apis) if badge is None else badge
+    with open(os.path.join(root, "apis.json"), "w", encoding="utf-8") as f:
+        json.dump({"total": total, "apis": apis}, f)
+    rows = "\n".join(
+        f"| [{a['name']}] ({a['url']}) | x | No | Yes | Unknown | Free |".replace("] (", "](")
+        for a in apis
+    )
+    with open(os.path.join(root, "README.md"), "w", encoding="utf-8") as f:
+        f.write(README.format(total=badge, rows=rows))
+
+
+class ValidateApisTest(unittest.TestCase):
+    def run_validator(self, apis, **kw):
+        with tempfile.TemporaryDirectory() as root:
+            write_repo(root, apis, **kw)
+            return validate_apis.main(root)
+
+    def test_valid_repo_passes(self):
+        self.assertEqual(self.run_validator([API]), 0)
+
+    def test_total_mismatch_fails(self):
+        self.assertEqual(self.run_validator([API], total=2), 1)
+
+    def test_badge_mismatch_fails(self):
+        self.assertEqual(self.run_validator([API], badge=9), 1)
+
+    def test_duplicate_name_case_insensitive_fails(self):
+        other = copy.deepcopy(API)
+        other["name"] = "example api"
+        self.assertEqual(self.run_validator([API, other]), 1)
+
+    def test_https_flag_mismatch_fails(self):
+        bad = copy.deepcopy(API)
+        bad["https"] = False
+        self.assertEqual(self.run_validator([bad]), 1)
+
+    def test_unknown_category_fails(self):
+        bad = copy.deepcopy(API)
+        bad["category"] = "No Such Section"
+        self.assertEqual(self.run_validator([bad]), 1)
+
+    def test_bad_auth_value_fails(self):
+        bad = copy.deepcopy(API)
+        bad["auth"] = "Sometimes"
+        self.assertEqual(self.run_validator([bad]), 1)
+
+    def test_missing_field_fails(self):
+        bad = copy.deepcopy(API)
+        del bad["free_tier"]
+        self.assertEqual(self.run_validator([bad]), 1)
+
+
+if __name__ == "__main__":
+    unittest.main()
