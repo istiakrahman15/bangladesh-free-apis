@@ -6,12 +6,14 @@ on:
       - apis.json
       - README.md
       - scripts/validate_apis.py
+      - scripts/test_validate_apis.py
       - .github/workflows/validate.yml
   pull_request:
     paths:
       - apis.json
       - README.md
       - scripts/validate_apis.py
+      - scripts/test_validate_apis.py
       - .github/workflows/validate.yml
 
 jobs:
@@ -23,3 +25,4 @@ jobs:
         with:
           python-version: "3.12"
       - run: python3 scripts/validate_apis.py
+      - run: python3 scripts/test_validate_apis.py
