@@ -11,7 +11,7 @@ Checks:
 - every API name in apis.json appears in README.md and the README
   badge count matches total
 
-Usage: python3 scripts/validate_apis.py
+Usage: python3 scripts/validate_apis.py [repo-root]
 """
 import json
 import os
@@ -25,10 +25,10 @@ AUTH_VALUES = {"No", "apiKey", "OAuth"}
 CORS_VALUES = {"Yes", "No", "Unknown"}
 
 
-def main():
+def main(root=ROOT):
     errors = []
     try:
-        data = json.load(open(os.path.join(ROOT, "apis.json"), encoding="utf-8"))
+        data = json.load(open(os.path.join(root, "apis.json"), encoding="utf-8"))
     except Exception as e:
         print(f"FAILED: apis.json unreadable: {e}")
         return 1
@@ -56,7 +56,7 @@ def main():
             errors.append(f"{name}: auth {api.get('auth')!r} not in {sorted(AUTH_VALUES)}")
         if api.get("cors") not in CORS_VALUES:
             errors.append(f"{name}: cors {api.get('cors')!r} not in {sorted(CORS_VALUES)}")
-    readme = open(os.path.join(ROOT, "README.md"), encoding="utf-8").read()
+    readme = open(os.path.join(root, "README.md"), encoding="utf-8").read()
     headings = set(re.findall(r"^## \d+\. (.+)$", readme, re.M))
     for api in apis:
         if api.get("category") not in headings:
@@ -79,4 +79,4 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(main(sys.argv[1] if len(sys.argv) > 1 else ROOT))
