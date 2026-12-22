@@ -87,6 +87,21 @@ class ValidateApisTest(unittest.TestCase):
         del bad["free_tier"]
         self.assertEqual(self.run_validator([bad]), 1)
 
+    def test_unknown_field_fails(self):
+        bad = copy.deepcopy(API)
+        bad["rating"] = 5
+        self.assertEqual(self.run_validator([bad]), 1)
+
+    def test_non_bool_https_fails(self):
+        bad = copy.deepcopy(API)
+        bad["https"] = "yes"
+        self.assertEqual(self.run_validator([bad]), 1)
+
+    def test_non_bool_bangladesh_relevant_fails(self):
+        bad = copy.deepcopy(API)
+        bad["bangladesh_relevant"] = "no"
+        self.assertEqual(self.run_validator([bad]), 1)
+
 
 if __name__ == "__main__":
     unittest.main()
