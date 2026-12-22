@@ -5,7 +5,7 @@ Free and legal APIs for Bangladeshi developers - weather, prayer times, cricket,
 [![License: MIT](https://img.shields.io/github/license/istiakrahman15/bangladesh-free-apis?style=flat-square&color=yellow)](LICENSE)
 [![GitHub Stars](https://img.shields.io/github/stars/istiakrahman15/bangladesh-free-apis?style=flat-square&logo=github)](https://github.com/istiakrahman15/bangladesh-free-apis/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/istiakrahman15/bangladesh-free-apis?style=flat-square&logo=github)](https://github.com/istiakrahman15/bangladesh-free-apis/network/members)
-[![APIs](https://img.shields.io/badge/APIs-153-blue?style=flat-square)](apis.json)
+[![APIs](https://img.shields.io/badge/APIs-159-blue?style=flat-square)](apis.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 [![Last Commit](https://img.shields.io/github/last-commit/istiakrahman15/bangladesh-free-apis?style=flat-square)](https://github.com/istiakrahman15/bangladesh-free-apis/commits/main)
 [![Support Me](https://img.shields.io/badge/Support-Me-FF6B35?style=flat-square&logo=heart&logoColor=white)](https://www.supportkori.com/istiakrahman15)
@@ -117,6 +117,7 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [Monitly](https://monit.ly/api-docs) | Official statistics from Eurostat, World Bank, OECD, IMF and WHO for 150 plus countries (stats dashboard) | apiKey | Yes | Yes | Free tier after signup |
 | [Statistics of the World](https://statisticsoftheworld.com/api-docs) | Economic data for 218 countries, GDP, population, inflation and 440 plus indicators from IMF and World Bank (country comparison) | No | Yes | Yes | Free |
 | [Fixer](https://fixer.io) | Current and historical foreign exchange rates (forex rates app) | apiKey | Yes | Unknown | Free tier after signup, paid plans for more |
+| [SEC EDGAR API](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) | US company filings and financial statement data from the SEC (stock research app) | No | Yes | No | Free, no key (declare a User-Agent with contact email; max 10 requests/second) |
 
 ## 6. News
 
@@ -266,6 +267,10 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [Mapbox](https://www.mapbox.com/pricing) | Maps, geocoding, directions and place search (map in your app) | apiKey | Yes | Unknown | Free: 50,000 web map loads per month, 100,000 geocoding and directions requests |
 | [OpenRouteService](https://openrouteservice.org/) | Directions, routing, isochrones and geocoding on OpenStreetMap data (delivery routes) | apiKey | Yes | Yes | Free Standard plan: 2,000 directions requests per day, 40 per minute |
 | [TomTom](https://developer.tomtom.com/pricing) | Maps, routing, traffic and search APIs (map and delivery apps) | apiKey | Yes | Unknown | Free Freemium: 50,000 tile requests plus 2,500 non-tile requests per day, no card |
+| [OSRM API](https://project-osrm.org/docs/v5.24.0/api/) | Driving routes, distances and travel times on OpenStreetMap data (route planner app) | No | Yes | Yes | Free, no key on the public demo server (light use; self-host for production) |
+| [Overpass API](https://wiki.openstreetmap.org/wiki/Overpass_API) | Query OpenStreetMap features like hospitals, schools and ATMs in an area (nearby places finder) | No | Yes | Yes | Free, no key on public instances (fair use, about 10,000 queries/day) |
+| [Photon API](https://photon.komoot.io/) | Fast place and address search with autocomplete on OpenStreetMap data (location search box) | No | Yes | Yes | Free, no key on the public instance (light use; self-host for production) |
+| [Valhalla API](https://valhalla.github.io/valhalla/api/) | Routing, isochrones and map matching for car, bike and foot on OpenStreetMap data (delivery area map) | No | Yes | Unknown | Free, no key on the public server (fair use; self-host for production) |
 
 ## 20. Anime, Games and Music
 
@@ -278,6 +283,7 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [MusicBrainz](https://musicbrainz.org/doc/Development/XML_Web_Service/Version_2) | Open music encyclopedia: artists, releases and recordings (music app) | No | Yes | Unknown | Free, no key, 1 request per second, User-Agent header required |
 | [Deezer](https://developers.deezer.com/api) | Music catalog: tracks, albums, artists and playlists (music player app) | OAuth | Yes | Unknown | Free, public catalog reads need no key, OAuth only for user data |
 | [Rick and Morty](https://rickandmortyapi.com) | Characters, locations and episodes from Rick and Morty, with images (fan and learning app) | No | Yes | Yes | Free, no key |
+| [Lichess API](https://lichess.org/api) | Chess player profiles, ratings, games, tournaments and puzzles (chess stats app) | No | Yes | Yes | Free, no key for public data (token only to play or access private data) |
 
 ## 21. Space, Science and Health
 
