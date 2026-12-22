@@ -6,6 +6,7 @@ Checks:
 - every entry has the required fields and names are unique
   (urls may repeat: two entries can share one docs page)
 - auth / cors values come from the documented set, urls are http(s)
+- no unknown fields, https / bangladesh_relevant are real booleans
 - https flag matches the url scheme, text fields are non-empty,
   names are unique ignoring case, categories match README headings
 - every API name in apis.json appears in README.md and the README
@@ -41,6 +42,12 @@ def main(root=ROOT):
         for field in REQUIRED:
             if field not in api:
                 errors.append(f"{name}: missing field {field}")
+        for field in api:
+            if field not in REQUIRED:
+                errors.append(f"{name}: unknown field {field}")
+        for field in ("https", "bangladesh_relevant"):
+            if field in api and not isinstance(api[field], bool):
+                errors.append(f"{name}: {field} must be true/false, got {api[field]!r}")
         url = api.get("url", "")
         if name.lower() in names:
             errors.append(f"{name}: duplicate name")
