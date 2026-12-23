@@ -5,7 +5,7 @@ Free and legal APIs for Bangladeshi developers - weather, prayer times, cricket,
 [![License: MIT](https://img.shields.io/github/license/istiakrahman15/bangladesh-free-apis?style=flat-square&color=yellow)](LICENSE)
 [![GitHub Stars](https://img.shields.io/github/stars/istiakrahman15/bangladesh-free-apis?style=flat-square&logo=github)](https://github.com/istiakrahman15/bangladesh-free-apis/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/istiakrahman15/bangladesh-free-apis?style=flat-square&logo=github)](https://github.com/istiakrahman15/bangladesh-free-apis/network/members)
-[![APIs](https://img.shields.io/badge/APIs-159-blue?style=flat-square)](apis.json)
+[![APIs](https://img.shields.io/badge/APIs-165-blue?style=flat-square)](apis.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 [![Last Commit](https://img.shields.io/github/last-commit/istiakrahman15/bangladesh-free-apis?style=flat-square)](https://github.com/istiakrahman15/bangladesh-free-apis/commits/main)
 [![Support Me](https://img.shields.io/badge/Support-Me-FF6B35?style=flat-square&logo=heart&logoColor=white)](https://www.supportkori.com/istiakrahman15)
@@ -105,6 +105,8 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [API-Football](https://www.api-football.com) | Football fixtures, live scores, leagues, standings, teams and players for 1,200 plus leagues (live score app) | apiKey | Yes | Unknown | Free, 100 requests per day, recent seasons only |
 | [TheSportsDB](https://www.thesportsdb.com) | Crowdsourced sports database: teams, leagues, events and artwork, free v1 with public test key (sports app) | apiKey | Yes | Unknown | Free v1 with test key, 30 requests per minute, v2 is paid only |
 | [CricAPI](https://www.cricapi.com) | Live cricket scores, fixtures, scorecards and player stats (Bangladesh cricket score app) | apiKey | Yes | Unknown | Free, 100 requests per day, fantasy endpoints are paid |
+| [Jolpica F1 API](https://api.jolpi.ca/ergast/f1/) | Formula 1 results, standings and calendars since 1950, Ergast-compatible (F1 stats app) | No | Yes | No | Free, no key (4 requests/second, 500/hour; custom User-Agent required) |
+| [OpenF1 API](https://openf1.org/) | Formula 1 timing, telemetry, positions and team radio since 2023 (F1 dashboard app) | No | Yes | Yes | Free, no key for historical data (3 requests/second, 30/minute; live sessions paid) |
 
 ## 5. Currency and Finance
 
@@ -165,6 +167,9 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [DataCite REST API](https://support.datacite.org/docs/api) | DOI metadata for research datasets, software and preprints (dataset search app) | No | Yes | Unknown | Free, no key or registration for reads |
 | [Unpaywall API](https://unpaywall.org/products/api) | Find a legal open access copy of a paper by DOI (free paper finder app) | No | Yes | Yes | Free, no key, email query parameter required, stay under 100000 calls per day |
 | [DOAJ API](https://doaj.org/api-docs) | Directory of open access journals and articles search (open access journal finder) | No | Yes | Unknown | Free, no key for search reads |
+| [Wikipedia REST API](https://en.wikipedia.org/api/rest_v1/) | Article summaries, extracts and thumbnails from Wikipedia in 300+ languages (knowledge app) | No | Yes | Yes | Free, no key (descriptive User-Agent required; rate limited) |
+| [Datamuse API](https://www.datamuse.com/api/) | Word finding by rhyme, meaning, sound and spelling for writers and word games (thesaurus app) | No | Yes | Yes | Free, no key up to 100,000 requests/day (key required from 2027-01-01) |
+| [PoetryDB API](https://poetrydb.org) | Full text of public-domain poems searchable by author, title and lines (poem of the day app) | No | Yes | Yes | Free, no key, no published rate limit |
 
 ## 9. Development and Testing
 
@@ -193,6 +198,7 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [The Met Collection API](https://metmuseum.github.io/) | 470,000 plus artworks, search and object records with public-domain images (art and gallery app) | No | Yes | Yes | Free, no key, CC0, 80 requests per second |
 | [Dog CEO](https://dog.ceo/dog-api/) | Random dog photos by breed and sub-breed, 20,000 plus images (fun image app) | No | Yes | Yes | Free, no key |
 | [Openverse API](https://api.openverse.org/v1/) | Search openly licensed images and audio with licence and attribution fields (free media picker for websites) | No | Yes | Unknown | Free anonymous, about 20 requests per minute and 200 per day, free registration raises limits, respect each licence |
+| [Art Institute of Chicago API](https://api.artic.edu/docs/) | Artworks, artists and exhibitions with IIIF images from the museum collection (art gallery app) | No | Yes | Yes | Free, no key (60 requests/minute anonymous; send AIC-User-Agent header) |
 
 ## 11. AI and Machine Learning
 
