@@ -102,6 +102,21 @@ class ValidateApisTest(unittest.TestCase):
         bad["bangladesh_relevant"] = "no"
         self.assertEqual(self.run_validator([bad]), 1)
 
+    def test_url_without_hostname_fails(self):
+        bad = copy.deepcopy(API)
+        bad["url"] = "https:///api"
+        self.assertEqual(self.run_validator([bad]), 1)
+
+    def test_url_with_whitespace_fails(self):
+        bad = copy.deepcopy(API)
+        bad["url"] = "https://example.com/my api"
+        self.assertEqual(self.run_validator([bad]), 1)
+
+    def test_name_with_whitespace_fails(self):
+        bad = copy.deepcopy(API)
+        bad["name"] = " Example API"
+        self.assertEqual(self.run_validator([bad]), 1)
+
 
 if __name__ == "__main__":
     unittest.main()
