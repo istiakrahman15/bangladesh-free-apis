@@ -7,6 +7,8 @@ Checks:
   (urls may repeat: two entries can share one docs page)
 - auth / cors values come from the documented set, urls are http(s)
 - no unknown fields, https / bangladesh_relevant are real booleans
+- urls have a real hostname and no whitespace; names have no
+  leading/trailing whitespace
 - https flag matches the url scheme, text fields are non-empty,
   names are unique ignoring case, categories match README headings
 - every API name in apis.json appears in README.md and the README
@@ -18,6 +20,7 @@ import json
 import os
 import re
 import sys
+from urllib.parse import urlparse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REQUIRED = ("name", "description", "auth", "https", "cors",
@@ -59,6 +62,13 @@ def main(root=ROOT):
             errors.append(f"{name}: https flag {api.get('https')!r} does not match url {url}")
         if not url.startswith(("https://", "http://")):
             errors.append(f"{name}: url is not http(s): {url}")
+        if any(ch.isspace() for ch in url):
+            errors.append(f"{name}: url contains whitespace: {url!r}")
+        host = urlparse(url).hostname or ""
+        if "." not in host:
+            errors.append(f"{name}: url has no valid hostname: {url}")
+        if name != name.strip():
+            errors.append(f"{name!r}: name has leading/trailing whitespace")
         if api.get("auth") not in AUTH_VALUES:
             errors.append(f"{name}: auth {api.get('auth')!r} not in {sorted(AUTH_VALUES)}")
         if api.get("cors") not in CORS_VALUES:
