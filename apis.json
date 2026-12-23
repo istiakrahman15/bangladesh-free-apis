@@ -1748,9 +1748,75 @@
       "bangladesh_relevant": false,
       "free_tier": "Free, no key (declare a User-Agent with contact email; max 10 requests/second)",
       "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces"
+    },
+    {
+      "name": "Wikipedia REST API",
+      "description": "Article summaries, extracts and thumbnails from Wikipedia in 300+ languages (knowledge app)",
+      "auth": "No",
+      "https": true,
+      "cors": "Yes",
+      "category": "Learning and Books",
+      "bangladesh_relevant": false,
+      "free_tier": "Free, no key (descriptive User-Agent required; rate limited)",
+      "url": "https://en.wikipedia.org/api/rest_v1/"
+    },
+    {
+      "name": "Datamuse API",
+      "description": "Word finding by rhyme, meaning, sound and spelling for writers and word games (thesaurus app)",
+      "auth": "No",
+      "https": true,
+      "cors": "Yes",
+      "category": "Learning and Books",
+      "bangladesh_relevant": false,
+      "free_tier": "Free, no key up to 100,000 requests/day (key required from 2027-01-01)",
+      "url": "https://www.datamuse.com/api/"
+    },
+    {
+      "name": "PoetryDB API",
+      "description": "Full text of public-domain poems searchable by author, title and lines (poem of the day app)",
+      "auth": "No",
+      "https": true,
+      "cors": "Yes",
+      "category": "Learning and Books",
+      "bangladesh_relevant": false,
+      "free_tier": "Free, no key, no published rate limit",
+      "url": "https://poetrydb.org"
+    },
+    {
+      "name": "Art Institute of Chicago API",
+      "description": "Artworks, artists and exhibitions with IIIF images from the museum collection (art gallery app)",
+      "auth": "No",
+      "https": true,
+      "cors": "Yes",
+      "category": "Images and Media",
+      "bangladesh_relevant": false,
+      "free_tier": "Free, no key (60 requests/minute anonymous; send AIC-User-Agent header)",
+      "url": "https://api.artic.edu/docs/"
+    },
+    {
+      "name": "Jolpica F1 API",
+      "description": "Formula 1 results, standings and calendars since 1950, Ergast-compatible (F1 stats app)",
+      "auth": "No",
+      "https": true,
+      "cors": "No",
+      "category": "Sports: Cricket and Football",
+      "bangladesh_relevant": false,
+      "free_tier": "Free, no key (4 requests/second, 500/hour; custom User-Agent required)",
+      "url": "https://api.jolpi.ca/ergast/f1/"
+    },
+    {
+      "name": "OpenF1 API",
+      "description": "Formula 1 timing, telemetry, positions and team radio since 2023 (F1 dashboard app)",
+      "auth": "No",
+      "https": true,
+      "cors": "Yes",
+      "category": "Sports: Cricket and Football",
+      "bangladesh_relevant": false,
+      "free_tier": "Free, no key for historical data (3 requests/second, 30/minute; live sessions paid)",
+      "url": "https://openf1.org/"
     }
   ],
   "description": "Free and legal APIs for Bangladeshi developers - weather, prayer times, cricket, football, currency, news, geography, education and more. No key needed for many, free tier for the rest.",
   "name": "bangladesh-free-apis",
-  "total": 159
+  "total": 165
 }
