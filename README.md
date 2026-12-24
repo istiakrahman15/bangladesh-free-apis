@@ -5,7 +5,7 @@ Free and legal APIs for Bangladeshi developers - weather, prayer times, cricket,
 [![License: MIT](https://img.shields.io/github/license/istiakrahman15/bangladesh-free-apis?style=flat-square&color=yellow)](LICENSE)
 [![GitHub Stars](https://img.shields.io/github/stars/istiakrahman15/bangladesh-free-apis?style=flat-square&logo=github)](https://github.com/istiakrahman15/bangladesh-free-apis/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/istiakrahman15/bangladesh-free-apis?style=flat-square&logo=github)](https://github.com/istiakrahman15/bangladesh-free-apis/network/members)
-[![APIs](https://img.shields.io/badge/APIs-165-blue?style=flat-square)](apis.json)
+[![APIs](https://img.shields.io/badge/APIs-171-blue?style=flat-square)](apis.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 [![Last Commit](https://img.shields.io/github/last-commit/istiakrahman15/bangladesh-free-apis?style=flat-square)](https://github.com/istiakrahman15/bangladesh-free-apis/commits/main)
 [![Support Me](https://img.shields.io/badge/Support-Me-FF6B35?style=flat-square&logo=heart&logoColor=white)](https://www.supportkori.com/istiakrahman15)
@@ -199,6 +199,7 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [Dog CEO](https://dog.ceo/dog-api/) | Random dog photos by breed and sub-breed, 20,000 plus images (fun image app) | No | Yes | Yes | Free, no key |
 | [Openverse API](https://api.openverse.org/v1/) | Search openly licensed images and audio with licence and attribution fields (free media picker for websites) | No | Yes | Unknown | Free anonymous, about 20 requests per minute and 200 per day, free registration raises limits, respect each licence |
 | [Art Institute of Chicago API](https://api.artic.edu/docs/) | Artworks, artists and exhibitions with IIIF images from the museum collection (art gallery app) | No | Yes | Yes | Free, no key (60 requests/minute anonymous; send AIC-User-Agent header) |
+| [Cleveland Museum of Art API](https://openaccess-api.clevelandart.org/) | 60,000 plus artworks with CC0 images, creators and exhibitions (art gallery app) | No | Yes | No | Free, no key, CC0 data and images where marked (no published rate limit, use responsibly) |
 
 ## 11. AI and Machine Learning
 
@@ -290,6 +291,10 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [Deezer](https://developers.deezer.com/api) | Music catalog: tracks, albums, artists and playlists (music player app) | OAuth | Yes | Unknown | Free, public catalog reads need no key, OAuth only for user data |
 | [Rick and Morty](https://rickandmortyapi.com) | Characters, locations and episodes from Rick and Morty, with images (fan and learning app) | No | Yes | Yes | Free, no key |
 | [Lichess API](https://lichess.org/api) | Chess player profiles, ratings, games, tournaments and puzzles (chess stats app) | No | Yes | Yes | Free, no key for public data (token only to play or access private data) |
+| [Scryfall API](https://scryfall.com/docs/api) | Magic: The Gathering cards, sets, rulings, images and daily prices (card collection app) | No | Yes | Yes | Free, no key (descriptive User-Agent and Accept headers required; 2 requests/second on card search, 10/second elsewhere) |
+| [OpenDota API](https://docs.opendota.com/) | Dota 2 matches, players, heroes and pro teams from parsed replays (esports stats app) | No | Yes | No | Free, no key for basic use (about 60 requests/minute; paid key raises limits) |
+| [D&D 5e API](https://www.dnd5eapi.co/docs/) | Dungeons and Dragons 5e SRD spells, monsters, classes, races and equipment (tabletop companion app) | No | Yes | Yes | Free, no key, open SRD content only (cache the static data) |
+| [Deck of Cards API](https://deckofcardsapi.com/) | Shuffle decks, draw cards and manage named piles with card images (card game app) | No | Yes | Yes | Free, no key, no published rate limit (decks expire after inactivity) |
 
 ## 21. Space, Science and Health
 
@@ -355,6 +360,7 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [TMDB API](https://developer.themoviedb.org/docs) | Movie and TV show details, posters, cast, ratings and trending lists (movie app) | apiKey | Yes | Unknown | Free for non-commercial use with attribution, about 40 requests per second, commercial use needs paid plan |
 | [Trakt API](https://developer.trakt.tv) | Movie and TV tracking, watchlists, ratings and what is trending (movie tracker app) | OAuth | Yes | Unknown | Free, public data needs only a free Client ID, user data needs OAuth |
 | [OMDb API](https://www.omdbapi.com) | Movie and TV details, posters, ratings and plot summaries from IMDb data (movie info app) | apiKey | Yes | Unknown | Free key, 1,000 requests per day, personal and non-commercial use |
+| [SWAPI](https://swapi.dev/documentation) | Star Wars people, films, planets, species, vehicles and starships with linked resources (fan and learning app) | No | Yes | Yes | Free, no key (10,000 requests/day per IP) |
 
 ## 28. Live TV and Radio
 
