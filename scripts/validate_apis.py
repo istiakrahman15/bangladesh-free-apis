@@ -7,8 +7,9 @@ Checks:
   (urls may repeat: two entries can share one docs page)
 - auth / cors values come from the documented set, urls are http(s)
 - no unknown fields, https / bangladesh_relevant are real booleans
-- urls have a real hostname and no whitespace; names have no
-  leading/trailing whitespace
+- urls have a real hostname, no whitespace and no embedded credentials;
+  names have no leading/trailing whitespace
+- the README link for each API points at the same url as apis.json
 - https flag matches the url scheme, text fields are non-empty,
   names are unique ignoring case, categories match README headings
 - every API name in apis.json appears in README.md and the README
@@ -64,9 +65,12 @@ def main(root=ROOT):
             errors.append(f"{name}: url is not http(s): {url}")
         if any(ch.isspace() for ch in url):
             errors.append(f"{name}: url contains whitespace: {url!r}")
-        host = urlparse(url).hostname or ""
+        parsed = urlparse(url)
+        host = parsed.hostname or ""
         if "." not in host:
             errors.append(f"{name}: url has no valid hostname: {url}")
+        if parsed.username or parsed.password:
+            errors.append(f"{name}: url contains embedded credentials")
         if name != name.strip():
             errors.append(f"{name!r}: name has leading/trailing whitespace")
         if api.get("auth") not in AUTH_VALUES:
@@ -78,9 +82,14 @@ def main(root=ROOT):
     for api in apis:
         if api.get("category") not in headings:
             errors.append(f"{api.get('name')}: category {api.get('category')!r} has no README heading")
+    links = dict(re.findall(r"\[([^\]]+)\]\((https?://[^)]+)\)", readme))
     for api in apis:
         if f"[{api['name']}](" not in readme:
             errors.append(f"{api['name']}: in apis.json but not linked in README.md")
+        elif links.get(api["name"]) != api.get("url"):
+            errors.append(
+                f"{api['name']}: README link {links.get(api['name'])} "
+                f"!= apis.json url {api.get('url')}")
     badge = re.search(r"badge/APIs-(\d+)-blue", readme)
     if not badge:
         errors.append("README.md: APIs badge not found")
