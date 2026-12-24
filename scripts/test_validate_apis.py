@@ -112,6 +112,22 @@ class ValidateApisTest(unittest.TestCase):
         bad["url"] = "https://example.com/my api"
         self.assertEqual(self.run_validator([bad]), 1)
 
+    def test_url_with_embedded_credentials_fails(self):
+        bad = copy.deepcopy(API)
+        bad["url"] = "https://user:pass@example.com/api"
+        self.assertEqual(self.run_validator([bad]), 1)
+
+    def test_readme_link_url_mismatch_fails(self):
+        # write_repo links the README row at api["url"]; rewrite the
+        # README afterwards so the link disagrees with apis.json.
+        with tempfile.TemporaryDirectory() as root:
+            write_repo(root, [API])
+            readme_path = os.path.join(root, "README.md")
+            text = open(readme_path, encoding="utf-8").read()
+            open(readme_path, "w", encoding="utf-8").write(
+                text.replace(API["url"], "https://example.com/other"))
+            self.assertEqual(validate_apis.main(root), 1)
+
     def test_name_with_whitespace_fails(self):
         bad = copy.deepcopy(API)
         bad["name"] = " Example API"
