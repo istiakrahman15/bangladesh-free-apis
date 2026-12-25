@@ -9,6 +9,8 @@ Checks:
 - no unknown fields, https / bangladesh_relevant are real booleans
 - urls have a real hostname, no whitespace and no embedded credentials;
   names have no leading/trailing whitespace
+- text fields are real strings with no pipe or control characters
+  (a pipe would break the README markdown table)
 - the README link for each API points at the same url as apis.json
 - https flag matches the url scheme, text fields are non-empty,
   names are unique ignoring case, categories match README headings
@@ -56,6 +58,12 @@ def main(root=ROOT):
         if name.lower() in names:
             errors.append(f"{name}: duplicate name")
         names.add(name.lower())
+        for field in ("name", "description", "free_tier", "category", "url"):
+            value = api.get(field)
+            if not isinstance(value, str):
+                errors.append(f"{name}: {field} must be a string, got {value!r}")
+            elif "|" in value or any(ord(ch) < 32 for ch in value):
+                errors.append(f"{name}: {field} contains a pipe or control character")
         for field in ("description", "free_tier", "category"):
             if not str(api.get(field, "")).strip():
                 errors.append(f"{name}: {field} is empty")
