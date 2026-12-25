@@ -128,6 +128,21 @@ class ValidateApisTest(unittest.TestCase):
                 text.replace(API["url"], "https://example.com/other"))
             self.assertEqual(validate_apis.main(root), 1)
 
+    def test_pipe_in_description_fails(self):
+        bad = copy.deepcopy(API)
+        bad["description"] = "Data | more data"
+        self.assertEqual(self.run_validator([bad]), 1)
+
+    def test_non_string_free_tier_fails(self):
+        bad = copy.deepcopy(API)
+        bad["free_tier"] = 1000
+        self.assertEqual(self.run_validator([bad]), 1)
+
+    def test_control_character_in_name_fails(self):
+        bad = copy.deepcopy(API)
+        bad["name"] = "Example\tAPI"
+        self.assertEqual(self.run_validator([bad]), 1)
+
     def test_name_with_whitespace_fails(self):
         bad = copy.deepcopy(API)
         bad["name"] = " Example API"
