@@ -5,7 +5,7 @@ Free and legal APIs for Bangladeshi developers - weather, prayer times, cricket,
 [![License: MIT](https://img.shields.io/github/license/istiakrahman15/bangladesh-free-apis?style=flat-square&color=yellow)](LICENSE)
 [![GitHub Stars](https://img.shields.io/github/stars/istiakrahman15/bangladesh-free-apis?style=flat-square&logo=github)](https://github.com/istiakrahman15/bangladesh-free-apis/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/istiakrahman15/bangladesh-free-apis?style=flat-square&logo=github)](https://github.com/istiakrahman15/bangladesh-free-apis/network/members)
-[![APIs](https://img.shields.io/badge/APIs-171-blue?style=flat-square)](apis.json)
+[![APIs](https://img.shields.io/badge/APIs-177-blue?style=flat-square)](apis.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 [![Last Commit](https://img.shields.io/github/last-commit/istiakrahman15/bangladesh-free-apis?style=flat-square)](https://github.com/istiakrahman15/bangladesh-free-apis/commits/main)
 [![Support Me](https://img.shields.io/badge/Support-Me-FF6B35?style=flat-square&logo=heart&logoColor=white)](https://www.supportkori.com/istiakrahman15)
@@ -185,6 +185,7 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [Cat Facts](https://catfact.ninja/) | Random cat facts as JSON (fun test data) | No | Yes | Yes | Free |
 | [Agify](https://agify.io) | Predicts the likely age for a first name, with sample size (demo and learning app, not a fact about a person) | No | Yes | Yes | Free, 100 requests per day, no key |
 | [JokeAPI](https://v2.jokeapi.dev) | Programming, pun and misc jokes with categories, safe mode and content filters (fun bot and widget) | No | Yes | Yes | Free, no key, 120 requests per minute |
+| [Chuck Norris API](https://api.chucknorris.io) | Random Chuck Norris jokes with categories and search (fun bot and widget) | No | Yes | Yes | Free, no key |
 
 ## 10. Images and Media
 
@@ -200,6 +201,7 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [Openverse API](https://api.openverse.org/v1/) | Search openly licensed images and audio with licence and attribution fields (free media picker for websites) | No | Yes | Unknown | Free anonymous, about 20 requests per minute and 200 per day, free registration raises limits, respect each licence |
 | [Art Institute of Chicago API](https://api.artic.edu/docs/) | Artworks, artists and exhibitions with IIIF images from the museum collection (art gallery app) | No | Yes | Yes | Free, no key (60 requests/minute anonymous; send AIC-User-Agent header) |
 | [Cleveland Museum of Art API](https://openaccess-api.clevelandart.org/) | 60,000 plus artworks with CC0 images, creators and exhibitions (art gallery app) | No | Yes | No | Free, no key, CC0 data and images where marked (no published rate limit, use responsibly) |
+| [DiceBear API](https://www.dicebear.com/how-to-use/http-api) | Deterministic SVG avatar generation from a seed string (profile placeholder images) | No | Yes | Unknown | Free, no key for non-commercial use (50 SVG requests per second) |
 
 ## 11. AI and Machine Learning
 
@@ -317,6 +319,10 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [CoinPaprika](https://docs.coinpaprika.com) | Cryptocurrency prices, market data and coin info, no key (crypto price app) | No | Yes | Unknown | Free, no key, 20,000 calls per month, personal use |
 | [npm Registry API](https://registry.npmjs.org) | npm package metadata, versions and download info (package search tool) | No | Yes | Unknown | Free, no key for public package reads |
 | [PyPI JSON API](https://pypi.org/pypi) | Python package metadata and release info (Python package tool) | No | Yes | Yes | Free, no key for public package reads |
+| [crates.io API](https://crates.io/api/v1) | Rust crate metadata, versions, downloads and dependencies (Rust package tool) | No | Yes | Yes | Free, no key for public reads (send a descriptive User-Agent) |
+| [RubyGems API](https://guides.rubygems.org/rubygems-org-api/) | Ruby gem metadata, versions, downloads and dependencies (Ruby package tool) | No | Yes | Yes | Free, no key for public reads |
+| [Packagist API](https://packagist.org/apidoc) | PHP Composer package metadata, versions and dependencies (PHP package tool) | No | Yes | Unknown | Free, no key for public reads (send a User-Agent with contact) |
+| [Homebrew Formulae API](https://formulae.brew.sh/api) | Homebrew formula and cask metadata, versions and install analytics (macOS package tool) | No | Yes | Yes | Free, no key, static JSON |
 
 ## 23. Search, Transport and Food
 
