@@ -1880,9 +1880,75 @@
       "https": true,
       "name": "SWAPI",
       "url": "https://swapi.dev/documentation"
+    },
+    {
+      "auth": "No",
+      "bangladesh_relevant": false,
+      "category": "Blockchain and Package Registries",
+      "cors": "Yes",
+      "description": "Rust crate metadata, versions, downloads and dependencies (Rust package tool)",
+      "free_tier": "Free, no key for public reads (send a descriptive User-Agent)",
+      "https": true,
+      "name": "crates.io API",
+      "url": "https://crates.io/api/v1"
+    },
+    {
+      "auth": "No",
+      "bangladesh_relevant": false,
+      "category": "Blockchain and Package Registries",
+      "cors": "Yes",
+      "description": "Ruby gem metadata, versions, downloads and dependencies (Ruby package tool)",
+      "free_tier": "Free, no key for public reads",
+      "https": true,
+      "name": "RubyGems API",
+      "url": "https://guides.rubygems.org/rubygems-org-api/"
+    },
+    {
+      "auth": "No",
+      "bangladesh_relevant": false,
+      "category": "Blockchain and Package Registries",
+      "cors": "Unknown",
+      "description": "PHP Composer package metadata, versions and dependencies (PHP package tool)",
+      "free_tier": "Free, no key for public reads (send a User-Agent with contact)",
+      "https": true,
+      "name": "Packagist API",
+      "url": "https://packagist.org/apidoc"
+    },
+    {
+      "auth": "No",
+      "bangladesh_relevant": false,
+      "category": "Blockchain and Package Registries",
+      "cors": "Yes",
+      "description": "Homebrew formula and cask metadata, versions and install analytics (macOS package tool)",
+      "free_tier": "Free, no key, static JSON",
+      "https": true,
+      "name": "Homebrew Formulae API",
+      "url": "https://formulae.brew.sh/api"
+    },
+    {
+      "auth": "No",
+      "bangladesh_relevant": false,
+      "category": "Development and Testing",
+      "cors": "Yes",
+      "description": "Random Chuck Norris jokes with categories and search (fun bot and widget)",
+      "free_tier": "Free, no key",
+      "https": true,
+      "name": "Chuck Norris API",
+      "url": "https://api.chucknorris.io"
+    },
+    {
+      "auth": "No",
+      "bangladesh_relevant": false,
+      "category": "Images and Media",
+      "cors": "Unknown",
+      "description": "Deterministic SVG avatar generation from a seed string (profile placeholder images)",
+      "free_tier": "Free, no key for non-commercial use (50 SVG requests per second)",
+      "https": true,
+      "name": "DiceBear API",
+      "url": "https://www.dicebear.com/how-to-use/http-api"
     }
   ],
   "description": "Free and legal APIs for Bangladeshi developers - weather, prayer times, cricket, football, currency, news, geography, education and more. No key needed for many, free tier for the rest.",
   "name": "bangladesh-free-apis",
-  "total": 171
+  "total": 177
 }
