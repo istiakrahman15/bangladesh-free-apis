@@ -148,6 +148,21 @@ class ValidateApisTest(unittest.TestCase):
         bad["name"] = " Example API"
         self.assertEqual(self.run_validator([bad]), 1)
 
+    def test_description_with_whitespace_fails(self):
+        bad = copy.deepcopy(API)
+        bad["description"] = " Example data (example app)"
+        self.assertEqual(self.run_validator([bad]), 1)
+
+    def test_name_with_square_brackets_fails(self):
+        bad = copy.deepcopy(API)
+        bad["name"] = "Example [API]"
+        self.assertEqual(self.run_validator([bad]), 1)
+
+    def test_url_with_parentheses_fails(self):
+        bad = copy.deepcopy(API)
+        bad["url"] = "https://example.com/api(1)"
+        self.assertEqual(self.run_validator([bad]), 1)
+
 
 if __name__ == "__main__":
     unittest.main()
