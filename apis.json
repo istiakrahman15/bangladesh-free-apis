@@ -1946,9 +1946,75 @@
       "https": true,
       "name": "DiceBear API",
       "url": "https://www.dicebear.com/how-to-use/http-api"
+    },
+    {
+      "name": "Jikan API",
+      "description": "Unofficial MyAnimeList anime and manga data: search, seasons, characters and top charts (anime tracker app)",
+      "auth": "No",
+      "https": true,
+      "cors": "Unknown",
+      "category": "Anime, Games and Music",
+      "bangladesh_relevant": false,
+      "free_tier": "Free, no key (3 requests/second, 60/minute; read-only)",
+      "url": "https://docs.api.jikan.moe/"
+    },
+    {
+      "name": "Kitsu API",
+      "description": "Anime and manga catalogue with synopses, ratings, episodes and artwork in JSON:API format (anime discovery app)",
+      "auth": "No",
+      "https": true,
+      "cors": "Unknown",
+      "category": "Anime, Games and Music",
+      "bangladesh_relevant": false,
+      "free_tier": "Free, no key for public reads (OAuth only for user libraries)",
+      "url": "https://kitsu.app/api/edge"
+    },
+    {
+      "name": "YGOPRODeck API",
+      "description": "Yu-Gi-Oh card database: card text, archetypes, banlists, sets and prices (card collection app)",
+      "auth": "No",
+      "https": true,
+      "cors": "Yes",
+      "category": "Anime, Games and Music",
+      "bangladesh_relevant": false,
+      "free_tier": "Free, no key (20 requests/second; cache data and images locally)",
+      "url": "https://db.ygoprodeck.com/api/v7"
+    },
+    {
+      "name": "Fake Store API",
+      "description": "Fake e-commerce REST data: products, categories, carts and users (shop prototype frontend)",
+      "auth": "No",
+      "https": true,
+      "cors": "Yes",
+      "category": "Development and Testing",
+      "bangladesh_relevant": false,
+      "free_tier": "Free, no key (writes are simulated, not persisted)",
+      "url": "https://fakestoreapi.com"
+    },
+    {
+      "name": "NuGet API",
+      "description": ".NET package search and metadata: versions, downloads, authors and descriptions (package search tool)",
+      "auth": "No",
+      "https": true,
+      "cors": "Yes",
+      "category": "Blockchain and Package Registries",
+      "bangladesh_relevant": false,
+      "free_tier": "Free, no key for reads (key only to publish packages)",
+      "url": "https://learn.microsoft.com/en-us/nuget/api/search-query-service-resource"
+    },
+    {
+      "name": "Maven Central Search API",
+      "description": "Java and Kotlin artifact search: groupId, artifactId, latest versions and packaging (JVM package tool)",
+      "auth": "No",
+      "https": true,
+      "cors": "Unknown",
+      "category": "Blockchain and Package Registries",
+      "bangladesh_relevant": false,
+      "free_tier": "Free, no key (Solr query syntax; cache results)",
+      "url": "https://search.maven.org/solrsearch/select"
     }
   ],
   "description": "Free and legal APIs for Bangladeshi developers - weather, prayer times, cricket, football, currency, news, geography, education and more. No key needed for many, free tier for the rest.",
   "name": "bangladesh-free-apis",
-  "total": 177
+  "total": 183
 }
