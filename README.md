@@ -5,7 +5,7 @@ Free and legal APIs for Bangladeshi developers - weather, prayer times, cricket,
 [![License: MIT](https://img.shields.io/github/license/istiakrahman15/bangladesh-free-apis?style=flat-square&color=yellow)](LICENSE)
 [![GitHub Stars](https://img.shields.io/github/stars/istiakrahman15/bangladesh-free-apis?style=flat-square&logo=github)](https://github.com/istiakrahman15/bangladesh-free-apis/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/istiakrahman15/bangladesh-free-apis?style=flat-square&logo=github)](https://github.com/istiakrahman15/bangladesh-free-apis/network/members)
-[![APIs](https://img.shields.io/badge/APIs-177-blue?style=flat-square)](apis.json)
+[![APIs](https://img.shields.io/badge/APIs-183-blue?style=flat-square)](apis.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 [![Last Commit](https://img.shields.io/github/last-commit/istiakrahman15/bangladesh-free-apis?style=flat-square)](https://github.com/istiakrahman15/bangladesh-free-apis/commits/main)
 [![Support Me](https://img.shields.io/badge/Support-Me-FF6B35?style=flat-square&logo=heart&logoColor=white)](https://www.supportkori.com/istiakrahman15)
@@ -186,6 +186,7 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [Agify](https://agify.io) | Predicts the likely age for a first name, with sample size (demo and learning app, not a fact about a person) | No | Yes | Yes | Free, 100 requests per day, no key |
 | [JokeAPI](https://v2.jokeapi.dev) | Programming, pun and misc jokes with categories, safe mode and content filters (fun bot and widget) | No | Yes | Yes | Free, no key, 120 requests per minute |
 | [Chuck Norris API](https://api.chucknorris.io) | Random Chuck Norris jokes with categories and search (fun bot and widget) | No | Yes | Yes | Free, no key |
+| [Fake Store API](https://fakestoreapi.com) | Fake e-commerce REST data: products, categories, carts and users (shop prototype frontend) | No | Yes | Yes | Free, no key (writes are simulated, not persisted) |
 
 ## 10. Images and Media
 
@@ -297,6 +298,9 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [OpenDota API](https://docs.opendota.com/) | Dota 2 matches, players, heroes and pro teams from parsed replays (esports stats app) | No | Yes | No | Free, no key for basic use (about 60 requests/minute; paid key raises limits) |
 | [D&D 5e API](https://www.dnd5eapi.co/docs/) | Dungeons and Dragons 5e SRD spells, monsters, classes, races and equipment (tabletop companion app) | No | Yes | Yes | Free, no key, open SRD content only (cache the static data) |
 | [Deck of Cards API](https://deckofcardsapi.com/) | Shuffle decks, draw cards and manage named piles with card images (card game app) | No | Yes | Yes | Free, no key, no published rate limit (decks expire after inactivity) |
+| [Jikan API](https://docs.api.jikan.moe/) | Unofficial MyAnimeList anime and manga data: search, seasons, characters and top charts (anime tracker app) | No | Yes | Unknown | Free, no key (3 requests/second, 60/minute; read-only) |
+| [Kitsu API](https://kitsu.app/api/edge) | Anime and manga catalogue with synopses, ratings, episodes and artwork in JSON:API format (anime discovery app) | No | Yes | Unknown | Free, no key for public reads (OAuth only for user libraries) |
+| [YGOPRODeck API](https://db.ygoprodeck.com/api/v7) | Yu-Gi-Oh card database: card text, archetypes, banlists, sets and prices (card collection app) | No | Yes | Yes | Free, no key (20 requests/second; cache data and images locally) |
 
 ## 21. Space, Science and Health
 
@@ -323,6 +327,8 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [RubyGems API](https://guides.rubygems.org/rubygems-org-api/) | Ruby gem metadata, versions, downloads and dependencies (Ruby package tool) | No | Yes | Yes | Free, no key for public reads |
 | [Packagist API](https://packagist.org/apidoc) | PHP Composer package metadata, versions and dependencies (PHP package tool) | No | Yes | Unknown | Free, no key for public reads (send a User-Agent with contact) |
 | [Homebrew Formulae API](https://formulae.brew.sh/api) | Homebrew formula and cask metadata, versions and install analytics (macOS package tool) | No | Yes | Yes | Free, no key, static JSON |
+| [NuGet API](https://learn.microsoft.com/en-us/nuget/api/search-query-service-resource) | .NET package search and metadata: versions, downloads, authors and descriptions (package search tool) | No | Yes | Yes | Free, no key for reads (key only to publish packages) |
+| [Maven Central Search API](https://search.maven.org/solrsearch/select) | Java and Kotlin artifact search: groupId, artifactId, latest versions and packaging (JVM package tool) | No | Yes | Unknown | Free, no key (Solr query syntax; cache results) |
 
 ## 23. Search, Transport and Food
 
