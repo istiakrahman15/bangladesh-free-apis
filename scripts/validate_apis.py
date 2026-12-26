@@ -10,7 +10,9 @@ Checks:
 - urls have a real hostname, no whitespace and no embedded credentials;
   names have no leading/trailing whitespace
 - text fields are real strings with no pipe or control characters
-  (a pipe would break the README markdown table)
+  (a pipe would break the README markdown table), no leading/trailing
+  whitespace, names have no square brackets and urls have no parentheses
+  or backticks (either would break the README markdown link)
 - the README link for each API points at the same url as apis.json
 - https flag matches the url scheme, text fields are non-empty,
   names are unique ignoring case, categories match README headings
@@ -81,6 +83,14 @@ def main(root=ROOT):
             errors.append(f"{name}: url contains embedded credentials")
         if name != name.strip():
             errors.append(f"{name!r}: name has leading/trailing whitespace")
+        for field in ("description", "free_tier", "category"):
+            value = api.get(field)
+            if isinstance(value, str) and value != value.strip():
+                errors.append(f"{name}: {field} has leading/trailing whitespace")
+        if isinstance(name, str) and ("[" in name or "]" in name):
+            errors.append(f"{name}: name contains square brackets")
+        if any(ch in url for ch in "()`"):
+            errors.append(f"{name}: url contains parentheses or backtick: {url}")
         if api.get("auth") not in AUTH_VALUES:
             errors.append(f"{name}: auth {api.get('auth')!r} not in {sorted(AUTH_VALUES)}")
         if api.get("cors") not in CORS_VALUES:
