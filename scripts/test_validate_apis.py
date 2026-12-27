@@ -163,6 +163,20 @@ class ValidateApisTest(unittest.TestCase):
         bad["url"] = "https://example.com/api(1)"
         self.assertEqual(self.run_validator([bad]), 1)
 
+    def test_uppercase_hostname_fails(self):
+        bad = copy.deepcopy(API)
+        bad["url"] = "https://EXAMPLE.com/api"
+        self.assertEqual(self.run_validator([bad]), 1)
+
+    def test_trailing_dot_hostname_fails(self):
+        bad = copy.deepcopy(API)
+        bad["url"] = "https://example.com./api"
+        self.assertEqual(self.run_validator([bad]), 1)
+
+    def test_default_port_url_fails(self):
+        bad = copy.deepcopy(API)
+        bad["url"] = "https://example.com:443/api"
+        self.assertEqual(self.run_validator([bad]), 1)
 
 if __name__ == "__main__":
     unittest.main()
