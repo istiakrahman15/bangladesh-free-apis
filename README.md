@@ -5,7 +5,7 @@ Free and legal APIs for Bangladeshi developers - weather, prayer times, cricket,
 [![License: MIT](https://img.shields.io/github/license/istiakrahman15/bangladesh-free-apis?style=flat-square&color=yellow)](LICENSE)
 [![GitHub Stars](https://img.shields.io/github/stars/istiakrahman15/bangladesh-free-apis?style=flat-square&logo=github)](https://github.com/istiakrahman15/bangladesh-free-apis/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/istiakrahman15/bangladesh-free-apis?style=flat-square&logo=github)](https://github.com/istiakrahman15/bangladesh-free-apis/network/members)
-[![APIs](https://img.shields.io/badge/APIs-183-blue?style=flat-square)](apis.json)
+[![APIs](https://img.shields.io/badge/APIs-189-blue?style=flat-square)](apis.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 [![Last Commit](https://img.shields.io/github/last-commit/istiakrahman15/bangladesh-free-apis?style=flat-square)](https://github.com/istiakrahman15/bangladesh-free-apis/commits/main)
 [![Support Me](https://img.shields.io/badge/Support-Me-FF6B35?style=flat-square&logo=heart&logoColor=white)](https://www.supportkori.com/istiakrahman15)
@@ -85,6 +85,9 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [wttr.in](https://wttr.in/:help) | Weather in your terminal and as JSON, no signup (quick weather check) | No | Yes | Yes | Free |
 | [NASA POWER](https://power.larc.nasa.gov/docs/) | Global solar and weather data for energy and agriculture (solar and farming apps in Bangladesh) | No | Yes | Yes | Free |
 | [Sunrise-Sunset](https://sunrise-sunset.org/api) | Sunrise, sunset, twilight, golden hour and moon data for any latitude and longitude (photography and prayer planning app) | No | Yes | Yes | Free, no signup, no key, attribution required |
+| [Open-Meteo Air Quality API](https://open-meteo.com/en/docs/air-quality-api) | PM2.5, PM10, ozone, nitrogen dioxide, European and US AQI and pollen forecasts for any coordinates (Dhaka air quality app) | No | Yes | Yes  Free, no key, fair use about 10000 calls per day |
+| [MET Norway Weather API](https://api.met.no/weatherapi/locationforecast/2.0/documentation) | Location forecasts from the Norwegian Meteorological Institute for any coordinates (weather app) | No | Yes | Unknown  Free, no key, identifying User-Agent required, under 20 requests per second |
+| [National Weather Service API](https://www.weather.gov/documentation/services-web-api) | US forecasts, alerts, observations and radar metadata from NOAA (weather alert app) | No | Yes | Unknown  Free, no key, User-Agent required |
 
 ## 3. Prayer Times and Islamic
 
@@ -314,6 +317,9 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [Open Notify API](http://open-notify.org/Open-Notify-API/) | Live International Space Station position and people currently in space (ISS tracker app) | No | No | Yes | Free, no key |
 | [USGS Earthquake Hazards Program](https://earthquake.usgs.gov/fdsnws/event/1/) | Real time and historical earthquake data worldwide (earthquake alerts) | No | Yes | Unknown | Free, no key, 20,000 results per query maximum |
 | [OpenFDA](https://open.fda.gov) | US FDA data on drugs, devices and food recalls (health research app) | apiKey | Yes | Unknown | Free, no key: 1,000 requests per day, free key: 120,000 per day |
+| [UK Carbon Intensity API](https://carbonintensity.org.uk/) | Forecast and actual carbon intensity of the Great Britain electricity grid (green energy dashboard) | No | Yes | Unknown  Free, no key, CC BY 4.0 |
+| [PubChem PUG REST API](https://pubchem.ncbi.nlm.nih.gov/docs/pug-rest) | Chemical compounds, properties, synonyms, bioassays and the periodic table from NCBI (chemistry learning app) | No | Yes | Unknown  Free, no key, max 5 requests per second |
+| [Ensembl REST API](https://rest.ensembl.org/) | Genes, transcripts, variants and comparative genomics data from Ensembl (bioinformatics tool) | No | Yes | Unknown  Free, no key, 15 requests per second |
 
 ## 22. Blockchain and Package Registries
 
