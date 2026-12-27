@@ -81,6 +81,13 @@ def main(root=ROOT):
             errors.append(f"{name}: url has no valid hostname: {url}")
         if parsed.username or parsed.password:
             errors.append(f"{name}: url contains embedded credentials")
+        raw_host = parsed.netloc.rsplit("@", 1)[-1].split(":")[0]
+        if raw_host != raw_host.lower():
+            errors.append(f"{name}: url hostname is not lowercase: {raw_host}")
+        if host.endswith("."):
+            errors.append(f"{name}: url hostname ends with a dot: {host}")
+        if parsed.port in (80, 443):
+            errors.append(f"{name}: url uses a default port: {url}")
         if name != name.strip():
             errors.append(f"{name!r}: name has leading/trailing whitespace")
         for field in ("description", "free_tier", "category"):
