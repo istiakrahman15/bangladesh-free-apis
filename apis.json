@@ -2012,9 +2012,75 @@
       "bangladesh_relevant": false,
       "free_tier": "Free, no key (Solr query syntax; cache results)",
       "url": "https://search.maven.org/solrsearch/select"
+    },
+    {
+      "name": "Open-Meteo Air Quality API",
+      "description": "PM2.5, PM10, ozone, nitrogen dioxide, European and US AQI and pollen forecasts for any coordinates (Dhaka air quality app)",
+      "auth": "No",
+      "https": true,
+      "cors": "Yes",
+      "category": "Weather",
+      "bangladesh_relevant": false,
+      "free_tier": "Free, no key, fair use about 10000 calls per day",
+      "url": "https://open-meteo.com/en/docs/air-quality-api"
+    },
+    {
+      "name": "MET Norway Weather API",
+      "description": "Location forecasts from the Norwegian Meteorological Institute for any coordinates (weather app)",
+      "auth": "No",
+      "https": true,
+      "cors": "Unknown",
+      "category": "Weather",
+      "bangladesh_relevant": false,
+      "free_tier": "Free, no key, identifying User-Agent required, under 20 requests per second",
+      "url": "https://api.met.no/weatherapi/locationforecast/2.0/documentation"
+    },
+    {
+      "name": "National Weather Service API",
+      "description": "US forecasts, alerts, observations and radar metadata from NOAA (weather alert app)",
+      "auth": "No",
+      "https": true,
+      "cors": "Unknown",
+      "category": "Weather",
+      "bangladesh_relevant": false,
+      "free_tier": "Free, no key, User-Agent required",
+      "url": "https://www.weather.gov/documentation/services-web-api"
+    },
+    {
+      "name": "UK Carbon Intensity API",
+      "description": "Forecast and actual carbon intensity of the Great Britain electricity grid (green energy dashboard)",
+      "auth": "No",
+      "https": true,
+      "cors": "Unknown",
+      "category": "Space, Science and Health",
+      "bangladesh_relevant": false,
+      "free_tier": "Free, no key, CC BY 4.0",
+      "url": "https://carbonintensity.org.uk/"
+    },
+    {
+      "name": "PubChem PUG REST API",
+      "description": "Chemical compounds, properties, synonyms, bioassays and the periodic table from NCBI (chemistry learning app)",
+      "auth": "No",
+      "https": true,
+      "cors": "Unknown",
+      "category": "Space, Science and Health",
+      "bangladesh_relevant": false,
+      "free_tier": "Free, no key, max 5 requests per second",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/docs/pug-rest"
+    },
+    {
+      "name": "Ensembl REST API",
+      "description": "Genes, transcripts, variants and comparative genomics data from Ensembl (bioinformatics tool)",
+      "auth": "No",
+      "https": true,
+      "cors": "Unknown",
+      "category": "Space, Science and Health",
+      "bangladesh_relevant": false,
+      "free_tier": "Free, no key, 15 requests per second",
+      "url": "https://rest.ensembl.org/"
     }
   ],
   "description": "Free and legal APIs for Bangladeshi developers - weather, prayer times, cricket, football, currency, news, geography, education and more. No key needed for many, free tier for the rest.",
   "name": "bangladesh-free-apis",
-  "total": 183
+  "total": 189
 }
