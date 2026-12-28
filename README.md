@@ -5,7 +5,7 @@ Free and legal APIs for Bangladeshi developers - weather, prayer times, cricket,
 [![License: MIT](https://img.shields.io/github/license/istiakrahman15/bangladesh-free-apis?style=flat-square&color=yellow)](LICENSE)
 [![GitHub Stars](https://img.shields.io/github/stars/istiakrahman15/bangladesh-free-apis?style=flat-square&logo=github)](https://github.com/istiakrahman15/bangladesh-free-apis/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/istiakrahman15/bangladesh-free-apis?style=flat-square&logo=github)](https://github.com/istiakrahman15/bangladesh-free-apis/network/members)
-[![APIs](https://img.shields.io/badge/APIs-189-blue?style=flat-square)](apis.json)
+[![APIs](https://img.shields.io/badge/APIs-195-blue?style=flat-square)](apis.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 [![Last Commit](https://img.shields.io/github/last-commit/istiakrahman15/bangladesh-free-apis?style=flat-square)](https://github.com/istiakrahman15/bangladesh-free-apis/commits/main)
 [![Support Me](https://img.shields.io/badge/Support-Me-FF6B35?style=flat-square&logo=heart&logoColor=white)](https://www.supportkori.com/istiakrahman15)
@@ -88,6 +88,7 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [Open-Meteo Air Quality API](https://open-meteo.com/en/docs/air-quality-api) | PM2.5, PM10, ozone, nitrogen dioxide, European and US AQI and pollen forecasts for any coordinates (Dhaka air quality app) | No | Yes | Yes  Free, no key, fair use about 10000 calls per day |
 | [MET Norway Weather API](https://api.met.no/weatherapi/locationforecast/2.0/documentation) | Location forecasts from the Norwegian Meteorological Institute for any coordinates (weather app) | No | Yes | Unknown  Free, no key, identifying User-Agent required, under 20 requests per second |
 | [National Weather Service API](https://www.weather.gov/documentation/services-web-api) | US forecasts, alerts, observations and radar metadata from NOAA (weather alert app) | No | Yes | Unknown  Free, no key, User-Agent required |
+| [RainViewer API](https://www.rainviewer.com/api.html) | Global weather radar map tiles and frame timeline from 1200 plus radars (rain radar map for Bangladesh monsoon app) | No | Yes | Yes | Free, no key for personal and educational use, attribution required, 100 requests per IP per minute |
 
 ## 3. Prayer Times and Islamic
 
@@ -173,6 +174,8 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [Wikipedia REST API](https://en.wikipedia.org/api/rest_v1/) | Article summaries, extracts and thumbnails from Wikipedia in 300+ languages (knowledge app) | No | Yes | Yes | Free, no key (descriptive User-Agent required; rate limited) |
 | [Datamuse API](https://www.datamuse.com/api/) | Word finding by rhyme, meaning, sound and spelling for writers and word games (thesaurus app) | No | Yes | Yes | Free, no key up to 100,000 requests/day (key required from 2027-01-01) |
 | [PoetryDB API](https://poetrydb.org) | Full text of public-domain poems searchable by author, title and lines (poem of the day app) | No | Yes | Yes | Free, no key, no published rate limit |
+| [DBLP API](https://dblp.org/faq/1474707.html) | Computer science bibliography search: publications, authors and venues from Schloss Dagstuhl (CS paper search app) | No | Yes | Unknown | Free, no key, send a descriptive User-Agent and avoid excessive concurrent requests |
+| [ZenQuotes API](https://docs.zenquotes.io/zenquotes-documentation/) | Random, daily and bulk inspirational quotes with author attribution (quote of the day widget) | No | Yes | No | Free, no key for random, today and quotes endpoints, attribution link required, 5 requests per 30 seconds per IP |
 
 ## 9. Development and Testing
 
@@ -206,6 +209,8 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [Art Institute of Chicago API](https://api.artic.edu/docs/) | Artworks, artists and exhibitions with IIIF images from the museum collection (art gallery app) | No | Yes | Yes | Free, no key (60 requests/minute anonymous; send AIC-User-Agent header) |
 | [Cleveland Museum of Art API](https://openaccess-api.clevelandart.org/) | 60,000 plus artworks with CC0 images, creators and exhibitions (art gallery app) | No | Yes | No | Free, no key, CC0 data and images where marked (no published rate limit, use responsibly) |
 | [DiceBear API](https://www.dicebear.com/how-to-use/http-api) | Deterministic SVG avatar generation from a seed string (profile placeholder images) | No | Yes | Unknown | Free, no key for non-commercial use (50 SVG requests per second) |
+| [RoboHash API](https://robohash.org/) | Deterministic robot, monster, cat and human avatar images generated from any text (profile placeholder images) | No | Yes | Yes | Free, no key, artwork is Creative Commons licensed and attribution is requested |
+| [UI Avatars API](https://ui-avatars.com/) | Initials avatar images generated from a name with size, colour and format options (profile placeholder images) | No | Yes | Yes | Free, no key, including commercial use, size 16 to 512 pixels |
 
 ## 11. AI and Machine Learning
 
@@ -320,6 +325,7 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [UK Carbon Intensity API](https://carbonintensity.org.uk/) | Forecast and actual carbon intensity of the Great Britain electricity grid (green energy dashboard) | No | Yes | Unknown  Free, no key, CC BY 4.0 |
 | [PubChem PUG REST API](https://pubchem.ncbi.nlm.nih.gov/docs/pug-rest) | Chemical compounds, properties, synonyms, bioassays and the periodic table from NCBI (chemistry learning app) | No | Yes | Unknown  Free, no key, max 5 requests per second |
 | [Ensembl REST API](https://rest.ensembl.org/) | Genes, transcripts, variants and comparative genomics data from Ensembl (bioinformatics tool) | No | Yes | Unknown  Free, no key, 15 requests per second |
+| [NOAA CO-OPS API](https://api.tidesandcurrents.noaa.gov/api/prod/) | US coastal tides, water levels, currents and meteorological observations by station (tide and coastal data app) | No | Yes | Unknown | Free, no key, add an application parameter to identify your requests |
 
 ## 22. Blockchain and Package Registries
 
