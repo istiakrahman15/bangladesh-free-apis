@@ -98,6 +98,10 @@ def main(root=ROOT):
             errors.append(f"{name}: name contains square brackets")
         if any(ch in url for ch in "()`"):
             errors.append(f"{name}: url contains parentheses or backtick: {url}")
+        if parsed.query:
+            errors.append(f"{name}: url contains a query string: {url}")
+        if "//" in parsed.path:
+            errors.append(f"{name}: url path contains a double slash: {url}")
         if api.get("auth") not in AUTH_VALUES:
             errors.append(f"{name}: auth {api.get('auth')!r} not in {sorted(AUTH_VALUES)}")
         if api.get("cors") not in CORS_VALUES:
