@@ -178,5 +178,20 @@ class ValidateApisTest(unittest.TestCase):
         bad["url"] = "https://example.com:443/api"
         self.assertEqual(self.run_validator([bad]), 1)
 
+    def test_url_with_query_string_fails(self):
+        bad = copy.deepcopy(API)
+        bad["url"] = "https://example.com/api?key=secret"
+        self.assertEqual(self.run_validator([bad]), 1)
+
+    def test_url_with_double_slash_path_fails(self):
+        bad = copy.deepcopy(API)
+        bad["url"] = "https://example.com//api"
+        self.assertEqual(self.run_validator([bad]), 1)
+
+    def test_url_with_fragment_passes(self):
+        ok = copy.deepcopy(API)
+        ok["url"] = "https://example.com/api#readme"
+        self.assertEqual(self.run_validator([ok]), 0)
+
 if __name__ == "__main__":
     unittest.main()
