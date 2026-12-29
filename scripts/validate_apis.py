@@ -7,7 +7,10 @@ Checks:
   (urls may repeat: two entries can share one docs page)
 - auth / cors values come from the documented set, urls are http(s)
 - no unknown fields, https / bangladesh_relevant are real booleans
-- urls have a real hostname, no whitespace and no embedded credentials;
+- urls have a real hostname, no whitespace and no embedded credentials,
+  and the hostname is not localhost or a private, loopback, link-local,
+  multicast, reserved or unspecified IP address (a public docs link must
+  not point at a local or internal address);
   names have no leading/trailing whitespace
 - text fields are real strings with no pipe or control characters
   (a pipe would break the README markdown table), no leading/trailing
@@ -21,6 +24,7 @@ Checks:
 
 Usage: python3 scripts/validate_apis.py [repo-root]
 """
+import ipaddress
 import json
 import os
 import re
@@ -86,6 +90,16 @@ def main(root=ROOT):
             errors.append(f"{name}: url hostname is not lowercase: {raw_host}")
         if host.endswith("."):
             errors.append(f"{name}: url hostname ends with a dot: {host}")
+        if host == "localhost" or host.endswith(".localhost"):
+            errors.append(f"{name}: url hostname is localhost: {host}")
+        try:
+            ip = ipaddress.ip_address(host)
+        except ValueError:
+            ip = None
+        if ip is not None and (ip.is_private or ip.is_loopback
+                               or ip.is_link_local or ip.is_multicast
+                               or ip.is_reserved or ip.is_unspecified):
+            errors.append(f"{name}: url hostname is a non-public IP address: {host}")
         if parsed.port in (80, 443):
             errors.append(f"{name}: url uses a default port: {url}")
         if name != name.strip():
