@@ -5,7 +5,7 @@ Free and legal APIs for Bangladeshi developers - weather, prayer times, cricket,
 [![License: MIT](https://img.shields.io/github/license/istiakrahman15/bangladesh-free-apis?style=flat-square&color=yellow)](LICENSE)
 [![GitHub Stars](https://img.shields.io/github/stars/istiakrahman15/bangladesh-free-apis?style=flat-square&logo=github)](https://github.com/istiakrahman15/bangladesh-free-apis/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/istiakrahman15/bangladesh-free-apis?style=flat-square&logo=github)](https://github.com/istiakrahman15/bangladesh-free-apis/network/members)
-[![APIs](https://img.shields.io/badge/APIs-195-blue?style=flat-square)](apis.json)
+[![APIs](https://img.shields.io/badge/APIs-201-blue?style=flat-square)](apis.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 [![Last Commit](https://img.shields.io/github/last-commit/istiakrahman15/bangladesh-free-apis?style=flat-square)](https://github.com/istiakrahman15/bangladesh-free-apis/commits/main)
 [![Support Me](https://img.shields.io/badge/Support-Me-FF6B35?style=flat-square&logo=heart&logoColor=white)](https://www.supportkori.com/istiakrahman15)
@@ -124,6 +124,7 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [Statistics of the World](https://statisticsoftheworld.com/api-docs) | Economic data for 218 countries, GDP, population, inflation and 440 plus indicators from IMF and World Bank (country comparison) | No | Yes | Yes | Free |
 | [Fixer](https://fixer.io) | Current and historical foreign exchange rates (forex rates app) | apiKey | Yes | Unknown | Free tier after signup, paid plans for more |
 | [SEC EDGAR API](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) | US company filings and financial statement data from the SEC (stock research app) | No | Yes | No | Free, no key (declare a User-Agent with contact email; max 10 requests/second) |
+| [Free Currency Exchange Rates API](https://github.com/fawazahmed0/exchange-api) | Daily exchange rates for 200 plus currencies including crypto and metals as static JSON, any base currency (USD to BDT converter) | No | Yes | Yes | Free, no key, no rate limits stated, daily updates |
 
 ## 6. News
 
@@ -146,6 +147,7 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [Zippopotam.us](http://www.zippopotam.us) | Place info by postal code: country, city and state (postcode lookup) | No | No | Unknown | Free |
 | [OpenStreetMap](http://wiki.openstreetmap.org/wiki/API) | Navigation, geolocation and geographical data from OpenStreetMap (map apps) | OAuth | No | Unknown | Free, editing API, read use should use Nominatim or Overpass |
 | [Open-Meteo Geocoding](https://open-meteo.com/en/docs) | City name to latitude and longitude, no key (turn Dhaka into coordinates for weather) | No | Yes | Yes | Free for non-commercial use |
+| [geoBoundaries API](https://www.geoboundaries.org/api) | Administrative boundary metadata and GeoJSON download links by country and level ADM0 to ADM5 (Bangladesh district map) | No | Yes | Yes | Free, no key, openly licensed layers, check each layer licence |
 
 ## 8. Learning and Books
 
@@ -270,6 +272,7 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [ipapi.co](https://ipapi.co/) | IP geolocation API with location and currency data (visitor country and currency) | No | Yes | Yes | Free trial: 1,000 requests per 24 hours, 30,000 per month |
 | [ipify](https://www.ipify.org/) | Your public IP address as plain text or JSON, IPv4 and IPv6 (network tools and scripts) | No | Yes | Yes | Free, no key, no stated limit |
 | [TimezoneDB](https://timezonedb.com/api) | Timezone and time conversion by zone or coordinates (event times in Dhaka time) | apiKey | Yes | Unknown | Free for personal and non-commercial use, 1 request per second |
+| [GeoJS](https://www.geojs.io/) | IP geolocation with country, city, coordinates, timezone and ASN for IPv4 and IPv6 (visitor location detection) | No | Yes | Yes | Free, no key, no rate limits stated |
 
 ## 18. Translation and Documents
 
@@ -289,6 +292,7 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [Overpass API](https://wiki.openstreetmap.org/wiki/Overpass_API) | Query OpenStreetMap features like hospitals, schools and ATMs in an area (nearby places finder) | No | Yes | Yes | Free, no key on public instances (fair use, about 10,000 queries/day) |
 | [Photon API](https://photon.komoot.io/) | Fast place and address search with autocomplete on OpenStreetMap data (location search box) | No | Yes | Yes | Free, no key on the public instance (light use; self-host for production) |
 | [Valhalla API](https://valhalla.github.io/valhalla/api/) | Routing, isochrones and map matching for car, bike and foot on OpenStreetMap data (delivery area map) | No | Yes | Unknown | Free, no key on the public server (fair use; self-host for production) |
+| [Open Topo Data](https://www.opentopodata.org/) | Ground elevation for coordinates from SRTM, ASTER and other open datasets (flood and terrain app for Bangladesh) | No | Yes | No | Free, no key, 1,000 calls per day, 1 call per second, 100 locations per call |
 
 ## 20. Anime, Games and Music
 
@@ -326,6 +330,7 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [PubChem PUG REST API](https://pubchem.ncbi.nlm.nih.gov/docs/pug-rest) | Chemical compounds, properties, synonyms, bioassays and the periodic table from NCBI (chemistry learning app) | No | Yes | Unknown  Free, no key, max 5 requests per second |
 | [Ensembl REST API](https://rest.ensembl.org/) | Genes, transcripts, variants and comparative genomics data from Ensembl (bioinformatics tool) | No | Yes | Unknown  Free, no key, 15 requests per second |
 | [NOAA CO-OPS API](https://api.tidesandcurrents.noaa.gov/api/prod/) | US coastal tides, water levels, currents and meteorological observations by station (tide and coastal data app) | No | Yes | Unknown | Free, no key, add an application parameter to identify your requests |
+| [UniProt REST API](https://www.uniprot.org/help/api) | Protein sequences, functions, structures and cross references with search and ID mapping (bioinformatics tool) | No | Yes | Yes | Free, no key, CC BY 4.0 data |
 
 ## 22. Blockchain and Package Registries
 
@@ -341,6 +346,7 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [Homebrew Formulae API](https://formulae.brew.sh/api) | Homebrew formula and cask metadata, versions and install analytics (macOS package tool) | No | Yes | Yes | Free, no key, static JSON |
 | [NuGet API](https://learn.microsoft.com/en-us/nuget/api/search-query-service-resource) | .NET package search and metadata: versions, downloads, authors and descriptions (package search tool) | No | Yes | Yes | Free, no key for reads (key only to publish packages) |
 | [Maven Central Search API](https://search.maven.org/solrsearch/select) | Java and Kotlin artifact search: groupId, artifactId, latest versions and packaging (JVM package tool) | No | Yes | Unknown | Free, no key (Solr query syntax; cache results) |
+| [mempool.space API](https://mempool.space/docs/api/rest) | Bitcoin blocks, transactions, addresses, mempool congestion and fee estimates (Bitcoin fee tracker) | No | Yes | Unknown | Free, no key for public REST endpoints, rate limited, self-host for volume |
 
 ## 23. Search, Transport and Food
 
