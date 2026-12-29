@@ -188,6 +188,31 @@ class ValidateApisTest(unittest.TestCase):
         bad["url"] = "https://example.com//api"
         self.assertEqual(self.run_validator([bad]), 1)
 
+    def test_loopback_ip_url_fails(self):
+        bad = copy.deepcopy(API)
+        bad["url"] = "https://127.0.0.1/api"
+        self.assertEqual(self.run_validator([bad]), 1)
+
+    def test_private_ip_url_fails(self):
+        bad = copy.deepcopy(API)
+        bad["url"] = "https://192.168.1.1/api"
+        self.assertEqual(self.run_validator([bad]), 1)
+
+    def test_link_local_ip_url_fails(self):
+        bad = copy.deepcopy(API)
+        bad["url"] = "https://169.254.1.1/api"
+        self.assertEqual(self.run_validator([bad]), 1)
+
+    def test_localhost_subdomain_url_fails(self):
+        bad = copy.deepcopy(API)
+        bad["url"] = "https://api.localhost/api"
+        self.assertEqual(self.run_validator([bad]), 1)
+
+    def test_public_ip_url_passes(self):
+        ok = copy.deepcopy(API)
+        ok["url"] = "https://8.8.8.8/api"
+        self.assertEqual(self.run_validator([ok]), 0)
+
     def test_url_with_fragment_passes(self):
         ok = copy.deepcopy(API)
         ok["url"] = "https://example.com/api#readme"
