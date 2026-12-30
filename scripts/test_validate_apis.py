@@ -218,5 +218,20 @@ class ValidateApisTest(unittest.TestCase):
         ok["url"] = "https://example.com/api#readme"
         self.assertEqual(self.run_validator([ok]), 0)
 
+    def test_underscore_hostname_fails(self):
+        bad = copy.deepcopy(API)
+        bad["url"] = "https://my_api.example.com/api"
+        self.assertEqual(self.run_validator([bad]), 1)
+
+    def test_leading_hyphen_hostname_label_fails(self):
+        bad = copy.deepcopy(API)
+        bad["url"] = "https://-api.example.com/api"
+        self.assertEqual(self.run_validator([bad]), 1)
+
+    def test_hyphenated_hostname_passes(self):
+        ok = copy.deepcopy(API)
+        ok["url"] = "https://my-api.example.com/api"
+        self.assertEqual(self.run_validator([ok]), 0)
+
 if __name__ == "__main__":
     unittest.main()
