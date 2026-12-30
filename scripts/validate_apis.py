@@ -10,7 +10,8 @@ Checks:
 - urls have a real hostname, no whitespace and no embedded credentials,
   and the hostname is not localhost or a private, loopback, link-local,
   multicast, reserved or unspecified IP address (a public docs link must
-  not point at a local or internal address);
+  not point at a local or internal address), and every hostname label is
+  valid DNS (letters, digits and interior hyphens only, no underscores);
   names have no leading/trailing whitespace
 - text fields are real strings with no pipe or control characters
   (a pipe would break the README markdown table), no leading/trailing
@@ -90,6 +91,9 @@ def main(root=ROOT):
             errors.append(f"{name}: url hostname is not lowercase: {raw_host}")
         if host.endswith("."):
             errors.append(f"{name}: url hostname ends with a dot: {host}")
+        for label in host.split("."):
+            if not re.fullmatch(r"[a-z0-9]([a-z0-9-]*[a-z0-9])?", label):
+                errors.append(f"{name}: url hostname has an invalid DNS label {label!r}: {host}")
         if host == "localhost" or host.endswith(".localhost"):
             errors.append(f"{name}: url hostname is localhost: {host}")
         try:
