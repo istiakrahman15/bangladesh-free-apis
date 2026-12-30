@@ -5,7 +5,7 @@ Free and legal APIs for Bangladeshi developers - weather, prayer times, cricket,
 [![License: MIT](https://img.shields.io/github/license/istiakrahman15/bangladesh-free-apis?style=flat-square&color=yellow)](LICENSE)
 [![GitHub Stars](https://img.shields.io/github/stars/istiakrahman15/bangladesh-free-apis?style=flat-square&logo=github)](https://github.com/istiakrahman15/bangladesh-free-apis/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/istiakrahman15/bangladesh-free-apis?style=flat-square&logo=github)](https://github.com/istiakrahman15/bangladesh-free-apis/network/members)
-[![APIs](https://img.shields.io/badge/APIs-201-blue?style=flat-square)](apis.json)
+[![APIs](https://img.shields.io/badge/APIs-207-blue?style=flat-square)](apis.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 [![Last Commit](https://img.shields.io/github/last-commit/istiakrahman15/bangladesh-free-apis?style=flat-square)](https://github.com/istiakrahman15/bangladesh-free-apis/commits/main)
 [![Support Me](https://img.shields.io/badge/Support-Me-FF6B35?style=flat-square&logo=heart&logoColor=white)](https://www.supportkori.com/istiakrahman15)
@@ -331,6 +331,12 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [Ensembl REST API](https://rest.ensembl.org/) | Genes, transcripts, variants and comparative genomics data from Ensembl (bioinformatics tool) | No | Yes | Unknown  Free, no key, 15 requests per second |
 | [NOAA CO-OPS API](https://api.tidesandcurrents.noaa.gov/api/prod/) | US coastal tides, water levels, currents and meteorological observations by station (tide and coastal data app) | No | Yes | Unknown | Free, no key, add an application parameter to identify your requests |
 | [UniProt REST API](https://www.uniprot.org/help/api) | Protein sequences, functions, structures and cross references with search and ID mapping (bioinformatics tool) | No | Yes | Yes | Free, no key, CC BY 4.0 data |
+| [ChEMBL API](https://www.ebi.ac.uk/chembl/api/data) | Bioactive molecules, targets, assays and measured bioactivity data from EMBL-EBI (drug discovery research app) | No | Yes | Yes | Free, no key, CC BY-SA 3.0 data, be courteous with request rate |
+| [RCSB PDB API](https://data.rcsb.org/) | Experimental 3D macromolecular structures, entry metadata, assemblies and ligands from the Protein Data Bank (structural biology tool) | No | Yes | Yes | Free, no key, no published hard rate limit |
+| [AlphaFold DB API](https://alphafold.ebi.ac.uk/) | Predicted protein structures with per-residue confidence scores and PDB or mmCIF downloads by UniProt accession (protein structure viewer) | No | Yes | Yes | Free, no key, CC BY 4.0 models, cite the AlphaFold papers |
+| [Open Targets Platform API](https://platform-docs.opentargets.org/data-access/graphql-api) | Gene and disease associations, evidence scores, known drugs and tractability for drug target identification via GraphQL (target discovery tool) | No | Yes | Yes | Free, no key, CC0 data, fair-use limits, bulk data via downloads |
+| [InterPro API](https://www.ebi.ac.uk/interpro/) | Protein families, domains and functional sites integrated from Pfam, PANTHER, PROSITE and other member databases (protein annotation tool) | No | Yes | Unknown | Free, no key, EMBL-EBI terms apply |
+| [NCBI E-utilities API](https://www.ncbi.nlm.nih.gov/books/NBK25501/) | Programmatic search and retrieval across PubMed, PMC, nucleotide, protein and other NCBI Entrez databases (literature search app) | No | Yes | Unknown | Free, no key at 3 requests per second, optional free key raises it to 10 |
 
 ## 22. Blockchain and Package Registries
 
