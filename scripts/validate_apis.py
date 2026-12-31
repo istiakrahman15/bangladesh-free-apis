@@ -22,6 +22,8 @@ Checks:
   names are unique ignoring case, categories match README headings
 - every API name in apis.json appears in README.md and the README
   badge count matches total
+- README API table rows have exactly 6 cells (a missing pipe merges
+  the CORS and free-tier columns and breaks the rendered table)
 
 Usage: python3 scripts/validate_apis.py [repo-root]
 """
@@ -137,6 +139,13 @@ def main(root=ROOT):
             errors.append(
                 f"{api['name']}: README link {links.get(api['name'])} "
                 f"!= apis.json url {api.get('url')}")
+    for line in readme.splitlines():
+        if line.startswith("| [") and "](" in line:
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            if len(cells) != 6:
+                errors.append(
+                    f"README.md: table row has {len(cells)} cells, "
+                    f"expected 6: {line[:80]}")
     badge = re.search(r"badge/APIs-(\d+)-blue", readme)
     if not badge:
         errors.append("README.md: APIs badge not found")
