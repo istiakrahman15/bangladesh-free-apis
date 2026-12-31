@@ -5,7 +5,7 @@ Free and legal APIs for Bangladeshi developers - weather, prayer times, cricket,
 [![License: MIT](https://img.shields.io/github/license/istiakrahman15/bangladesh-free-apis?style=flat-square&color=yellow)](LICENSE)
 [![GitHub Stars](https://img.shields.io/github/stars/istiakrahman15/bangladesh-free-apis?style=flat-square&logo=github)](https://github.com/istiakrahman15/bangladesh-free-apis/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/istiakrahman15/bangladesh-free-apis?style=flat-square&logo=github)](https://github.com/istiakrahman15/bangladesh-free-apis/network/members)
-[![APIs](https://img.shields.io/badge/APIs-207-blue?style=flat-square)](apis.json)
+[![APIs](https://img.shields.io/badge/APIs-213-blue?style=flat-square)](apis.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 [![Last Commit](https://img.shields.io/github/last-commit/istiakrahman15/bangladesh-free-apis?style=flat-square)](https://github.com/istiakrahman15/bangladesh-free-apis/commits/main)
 [![Support Me](https://img.shields.io/badge/Support-Me-FF6B35?style=flat-square&logo=heart&logoColor=white)](https://www.supportkori.com/istiakrahman15)
@@ -85,9 +85,9 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [wttr.in](https://wttr.in/:help) | Weather in your terminal and as JSON, no signup (quick weather check) | No | Yes | Yes | Free |
 | [NASA POWER](https://power.larc.nasa.gov/docs/) | Global solar and weather data for energy and agriculture (solar and farming apps in Bangladesh) | No | Yes | Yes | Free |
 | [Sunrise-Sunset](https://sunrise-sunset.org/api) | Sunrise, sunset, twilight, golden hour and moon data for any latitude and longitude (photography and prayer planning app) | No | Yes | Yes | Free, no signup, no key, attribution required |
-| [Open-Meteo Air Quality API](https://open-meteo.com/en/docs/air-quality-api) | PM2.5, PM10, ozone, nitrogen dioxide, European and US AQI and pollen forecasts for any coordinates (Dhaka air quality app) | No | Yes | Yes  Free, no key, fair use about 10000 calls per day |
-| [MET Norway Weather API](https://api.met.no/weatherapi/locationforecast/2.0/documentation) | Location forecasts from the Norwegian Meteorological Institute for any coordinates (weather app) | No | Yes | Unknown  Free, no key, identifying User-Agent required, under 20 requests per second |
-| [National Weather Service API](https://www.weather.gov/documentation/services-web-api) | US forecasts, alerts, observations and radar metadata from NOAA (weather alert app) | No | Yes | Unknown  Free, no key, User-Agent required |
+| [Open-Meteo Air Quality API](https://open-meteo.com/en/docs/air-quality-api) | PM2.5, PM10, ozone, nitrogen dioxide, European and US AQI and pollen forecasts for any coordinates (Dhaka air quality app) | No | Yes | Yes | Free, no key, fair use about 10000 calls per day |
+| [MET Norway Weather API](https://api.met.no/weatherapi/locationforecast/2.0/documentation) | Location forecasts from the Norwegian Meteorological Institute for any coordinates (weather app) | No | Yes | Unknown | Free, no key, identifying User-Agent required, under 20 requests per second |
+| [National Weather Service API](https://www.weather.gov/documentation/services-web-api) | US forecasts, alerts, observations and radar metadata from NOAA (weather alert app) | No | Yes | Unknown | Free, no key, User-Agent required |
 | [RainViewer API](https://www.rainviewer.com/api.html) | Global weather radar map tiles and frame timeline from 1200 plus radars (rain radar map for Bangladesh monsoon app) | No | Yes | Yes | Free, no key for personal and educational use, attribution required, 100 requests per IP per minute |
 
 ## 3. Prayer Times and Islamic
@@ -148,6 +148,7 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [OpenStreetMap](http://wiki.openstreetmap.org/wiki/API) | Navigation, geolocation and geographical data from OpenStreetMap (map apps) | OAuth | No | Unknown | Free, editing API, read use should use Nominatim or Overpass |
 | [Open-Meteo Geocoding](https://open-meteo.com/en/docs) | City name to latitude and longitude, no key (turn Dhaka into coordinates for weather) | No | Yes | Yes | Free for non-commercial use |
 | [geoBoundaries API](https://www.geoboundaries.org/api) | Administrative boundary metadata and GeoJSON download links by country and level ADM0 to ADM5 (Bangladesh district map) | No | Yes | Yes | Free, no key, openly licensed layers, check each layer licence |
+| [Nationalize.io API](https://nationalize.io/) | Predicts likely countries of origin for a name with probabilities, statistical only (name statistics tool) | No | Yes | Yes | Free basic use with no key, optional free key raises the monthly name limit |
 
 ## 8. Learning and Books
 
@@ -326,9 +327,9 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [Open Notify API](http://open-notify.org/Open-Notify-API/) | Live International Space Station position and people currently in space (ISS tracker app) | No | No | Yes | Free, no key |
 | [USGS Earthquake Hazards Program](https://earthquake.usgs.gov/fdsnws/event/1/) | Real time and historical earthquake data worldwide (earthquake alerts) | No | Yes | Unknown | Free, no key, 20,000 results per query maximum |
 | [OpenFDA](https://open.fda.gov) | US FDA data on drugs, devices and food recalls (health research app) | apiKey | Yes | Unknown | Free, no key: 1,000 requests per day, free key: 120,000 per day |
-| [UK Carbon Intensity API](https://carbonintensity.org.uk/) | Forecast and actual carbon intensity of the Great Britain electricity grid (green energy dashboard) | No | Yes | Unknown  Free, no key, CC BY 4.0 |
-| [PubChem PUG REST API](https://pubchem.ncbi.nlm.nih.gov/docs/pug-rest) | Chemical compounds, properties, synonyms, bioassays and the periodic table from NCBI (chemistry learning app) | No | Yes | Unknown  Free, no key, max 5 requests per second |
-| [Ensembl REST API](https://rest.ensembl.org/) | Genes, transcripts, variants and comparative genomics data from Ensembl (bioinformatics tool) | No | Yes | Unknown  Free, no key, 15 requests per second |
+| [UK Carbon Intensity API](https://carbonintensity.org.uk/) | Forecast and actual carbon intensity of the Great Britain electricity grid (green energy dashboard) | No | Yes | Unknown | Free, no key, CC BY 4.0 |
+| [PubChem PUG REST API](https://pubchem.ncbi.nlm.nih.gov/docs/pug-rest) | Chemical compounds, properties, synonyms, bioassays and the periodic table from NCBI (chemistry learning app) | No | Yes | Unknown | Free, no key, max 5 requests per second |
+| [Ensembl REST API](https://rest.ensembl.org/) | Genes, transcripts, variants and comparative genomics data from Ensembl (bioinformatics tool) | No | Yes | Unknown | Free, no key, 15 requests per second |
 | [NOAA CO-OPS API](https://api.tidesandcurrents.noaa.gov/api/prod/) | US coastal tides, water levels, currents and meteorological observations by station (tide and coastal data app) | No | Yes | Unknown | Free, no key, add an application parameter to identify your requests |
 | [UniProt REST API](https://www.uniprot.org/help/api) | Protein sequences, functions, structures and cross references with search and ID mapping (bioinformatics tool) | No | Yes | Yes | Free, no key, CC BY 4.0 data |
 | [ChEMBL API](https://www.ebi.ac.uk/chembl/api/data) | Bioactive molecules, targets, assays and measured bioactivity data from EMBL-EBI (drug discovery research app) | No | Yes | Yes | Free, no key, CC BY-SA 3.0 data, be courteous with request rate |
@@ -337,6 +338,10 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [Open Targets Platform API](https://platform-docs.opentargets.org/data-access/graphql-api) | Gene and disease associations, evidence scores, known drugs and tractability for drug target identification via GraphQL (target discovery tool) | No | Yes | Yes | Free, no key, CC0 data, fair-use limits, bulk data via downloads |
 | [InterPro API](https://www.ebi.ac.uk/interpro/) | Protein families, domains and functional sites integrated from Pfam, PANTHER, PROSITE and other member databases (protein annotation tool) | No | Yes | Unknown | Free, no key, EMBL-EBI terms apply |
 | [NCBI E-utilities API](https://www.ncbi.nlm.nih.gov/books/NBK25501/) | Programmatic search and retrieval across PubMed, PMC, nucleotide, protein and other NCBI Entrez databases (literature search app) | No | Yes | Unknown | Free, no key at 3 requests per second, optional free key raises it to 10 |
+| [SpaceX API](https://github.com/r-spacex/SpaceX-API) | Community r/SpaceX data on launches, rockets, capsules, crew, ships and Starlink (space dashboard app) | No | Yes | Unknown | Free, no key for reads, project archived in 2026 so treat data as historical |
+| [Where the ISS at API](https://wheretheiss.at/w/developer) | Live ISS position, altitude, velocity, footprint and TLE orbital elements (ISS tracker app) | No | Yes | Yes | Free, no key, about 1 request per second |
+| [Solar System OpenData API](https://api.le-systeme-solaire.net/en/) | Planets, dwarf planets, moons, asteroids and comets with physical and orbital data (astronomy learning app) | apiKey | Yes | Unknown | Free token required since 2025, token and access stay free |
+| [CelesTrak GP Data API](https://celestrak.org/NORAD/documentation/gp-data-formats.php) | Current orbital elements for tracked satellites as TLE, JSON, CSV or XML by catalog number, name or group (satellite pass predictor) | No | Yes | Yes | Free, no key, download each dataset once per update, data refreshes about every 2 hours |
 
 ## 22. Blockchain and Package Registries
 
@@ -369,6 +374,7 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | --- | --- | --- | --- | --- | --- |
 | [Data.gov](https://api.data.gov/) | US government open data: datasets from many federal agencies (open data dashboards) | apiKey | Yes | Unknown | Free tier after signup, personal key: 1,000 requests per hour |
 | [TVmaze](https://www.tvmaze.com/api) | TV show, episode and schedule data with images (TV tracker app) | No | Yes | Yes | Free, no key, 20 requests per 10 seconds per IP |
+| [xkcd API](https://xkcd.com/info.0.json) | Latest or numbered xkcd comic metadata with image URL, title, alt text and date (comic of the day widget) | No | Yes | No | Free, no key, no published rate limit, comics CC BY-NC 2.5 |
 
 ## 25. Streaming and Video
 
