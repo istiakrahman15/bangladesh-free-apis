@@ -233,5 +233,23 @@ class ValidateApisTest(unittest.TestCase):
         ok["url"] = "https://my-api.example.com/api"
         self.assertEqual(self.run_validator([ok]), 0)
 
+    def test_readme_row_missing_pipe_fails(self):
+        with tempfile.TemporaryDirectory() as root:
+            write_repo(root, [API])
+            path = os.path.join(root, "README.md")
+            text = open(path, encoding="utf-8").read()
+            text = text.replace("| Unknown | Free |", "| Unknown  Free |")
+            open(path, "w", encoding="utf-8").write(text)
+            self.assertEqual(validate_apis.main(root), 1)
+
+    def test_readme_row_extra_cell_fails(self):
+        with tempfile.TemporaryDirectory() as root:
+            write_repo(root, [API])
+            path = os.path.join(root, "README.md")
+            text = open(path, encoding="utf-8").read()
+            text = text.replace("| Unknown | Free |", "| Unknown | Free | extra |")
+            open(path, "w", encoding="utf-8").write(text)
+            self.assertEqual(validate_apis.main(root), 1)
+
 if __name__ == "__main__":
     unittest.main()
