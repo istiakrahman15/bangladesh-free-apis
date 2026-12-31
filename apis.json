@@ -2276,9 +2276,75 @@
       "bangladesh_relevant": false,
       "free_tier": "Free, no key at 3 requests per second, optional free key raises it to 10",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK25501/"
+    },
+    {
+      "name": "xkcd API",
+      "description": "Latest or numbered xkcd comic metadata with image URL, title, alt text and date (comic of the day widget)",
+      "auth": "No",
+      "https": true,
+      "cors": "No",
+      "category": "Government Open Data and Entertainment",
+      "bangladesh_relevant": false,
+      "free_tier": "Free, no key, no published rate limit, comics CC BY-NC 2.5",
+      "url": "https://xkcd.com/info.0.json"
+    },
+    {
+      "name": "Nationalize.io API",
+      "description": "Predicts likely countries of origin for a name with probabilities, statistical only (name statistics tool)",
+      "auth": "No",
+      "https": true,
+      "cors": "Yes",
+      "category": "Geography and Countries",
+      "bangladesh_relevant": false,
+      "free_tier": "Free basic use with no key, optional free key raises the monthly name limit",
+      "url": "https://nationalize.io/"
+    },
+    {
+      "name": "SpaceX API",
+      "description": "Community r/SpaceX data on launches, rockets, capsules, crew, ships and Starlink (space dashboard app)",
+      "auth": "No",
+      "https": true,
+      "cors": "Unknown",
+      "category": "Space, Science and Health",
+      "bangladesh_relevant": false,
+      "free_tier": "Free, no key for reads, project archived in 2026 so treat data as historical",
+      "url": "https://github.com/r-spacex/SpaceX-API"
+    },
+    {
+      "name": "Where the ISS at API",
+      "description": "Live ISS position, altitude, velocity, footprint and TLE orbital elements (ISS tracker app)",
+      "auth": "No",
+      "https": true,
+      "cors": "Yes",
+      "category": "Space, Science and Health",
+      "bangladesh_relevant": false,
+      "free_tier": "Free, no key, about 1 request per second",
+      "url": "https://wheretheiss.at/w/developer"
+    },
+    {
+      "name": "Solar System OpenData API",
+      "description": "Planets, dwarf planets, moons, asteroids and comets with physical and orbital data (astronomy learning app)",
+      "auth": "apiKey",
+      "https": true,
+      "cors": "Unknown",
+      "category": "Space, Science and Health",
+      "bangladesh_relevant": false,
+      "free_tier": "Free token required since 2025, token and access stay free",
+      "url": "https://api.le-systeme-solaire.net/en/"
+    },
+    {
+      "name": "CelesTrak GP Data API",
+      "description": "Current orbital elements for tracked satellites as TLE, JSON, CSV or XML by catalog number, name or group (satellite pass predictor)",
+      "auth": "No",
+      "https": true,
+      "cors": "Yes",
+      "category": "Space, Science and Health",
+      "bangladesh_relevant": false,
+      "free_tier": "Free, no key, download each dataset once per update, data refreshes about every 2 hours",
+      "url": "https://celestrak.org/NORAD/documentation/gp-data-formats.php"
     }
   ],
   "description": "Free and legal APIs for Bangladeshi developers - weather, prayer times, cricket, football, currency, news, geography, education and more. No key needed for many, free tier for the rest.",
   "name": "bangladesh-free-apis",
-  "total": 207
+  "total": 213
 }
