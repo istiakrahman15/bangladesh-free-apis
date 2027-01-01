@@ -23,7 +23,9 @@ Checks:
 - every API name in apis.json appears in README.md and the README
   badge count matches total
 - README API table rows have exactly 6 cells (a missing pipe merges
-  the CORS and free-tier columns and breaks the rendered table)
+  the CORS and free-tier columns and breaks the rendered table), and
+  every cell matches apis.json (description, auth, https, cors and
+  free tier), so the README cannot silently drift from the data
 
 Usage: python3 scripts/validate_apis.py [repo-root]
 """
@@ -139,6 +141,7 @@ def main(root=ROOT):
             errors.append(
                 f"{api['name']}: README link {links.get(api['name'])} "
                 f"!= apis.json url {api.get('url')}")
+    by_name = {api.get("name"): api for api in apis}
     for line in readme.splitlines():
         if line.startswith("| [") and "](" in line:
             cells = [c.strip() for c in line.strip().strip("|").split("|")]
@@ -146,6 +149,18 @@ def main(root=ROOT):
                 errors.append(
                     f"README.md: table row has {len(cells)} cells, "
                     f"expected 6: {line[:80]}")
+                continue
+            match = re.match(r"\[([^\]]+)\]\(", cells[0])
+            api = by_name.get(match.group(1)) if match else None
+            if api is None:
+                continue
+            expected = [api.get("description"), api.get("auth"),
+                        "Yes" if api.get("https") else "No",
+                        api.get("cors"), api.get("free_tier")]
+            if cells[1:] != expected:
+                errors.append(
+                    f"{api.get('name')}: README row cells {cells[1:]} "
+                    f"do not match apis.json {expected}")
     badge = re.search(r"badge/APIs-(\d+)-blue", readme)
     if not badge:
         errors.append("README.md: APIs badge not found")
