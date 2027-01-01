@@ -40,7 +40,9 @@ def write_repo(root, apis, total=None, badge=None):
     with open(os.path.join(root, "apis.json"), "w", encoding="utf-8") as f:
         json.dump({"total": total, "apis": apis}, f)
     rows = "\n".join(
-        f"| [{a['name']}] ({a['url']}) | x | No | Yes | Unknown | Free |".replace("] (", "](")
+        f"| [{a.get('name','?')}] ({a.get('url','')}) | {a.get('description','')} | {a.get('auth','')} | "
+        f"{'Yes' if a.get('https') else 'No'} | {a.get('cors','')} | {a.get('free_tier','')} |"
+        .replace("] (", "](")
         for a in apis
     )
     with open(os.path.join(root, "README.md"), "w", encoding="utf-8") as f:
@@ -238,7 +240,7 @@ class ValidateApisTest(unittest.TestCase):
             write_repo(root, [API])
             path = os.path.join(root, "README.md")
             text = open(path, encoding="utf-8").read()
-            text = text.replace("| Unknown | Free |", "| Unknown  Free |")
+            text = text.replace("| Unknown | Free, no key |", "| Unknown  Free, no key |")
             open(path, "w", encoding="utf-8").write(text)
             self.assertEqual(validate_apis.main(root), 1)
 
@@ -247,7 +249,34 @@ class ValidateApisTest(unittest.TestCase):
             write_repo(root, [API])
             path = os.path.join(root, "README.md")
             text = open(path, encoding="utf-8").read()
-            text = text.replace("| Unknown | Free |", "| Unknown | Free | extra |")
+            text = text.replace("| Unknown | Free, no key |", "| Unknown | Free, no key | extra |")
+            open(path, "w", encoding="utf-8").write(text)
+            self.assertEqual(validate_apis.main(root), 1)
+
+    def test_readme_description_mismatch_fails(self):
+        with tempfile.TemporaryDirectory() as root:
+            write_repo(root, [API])
+            path = os.path.join(root, "README.md")
+            text = open(path, encoding="utf-8").read()
+            text = text.replace("Example data (example app)", "Other data")
+            open(path, "w", encoding="utf-8").write(text)
+            self.assertEqual(validate_apis.main(root), 1)
+
+    def test_readme_auth_cell_mismatch_fails(self):
+        with tempfile.TemporaryDirectory() as root:
+            write_repo(root, [API])
+            path = os.path.join(root, "README.md")
+            text = open(path, encoding="utf-8").read()
+            text = text.replace("| No | Yes |", "| apiKey | Yes |")
+            open(path, "w", encoding="utf-8").write(text)
+            self.assertEqual(validate_apis.main(root), 1)
+
+    def test_readme_free_tier_mismatch_fails(self):
+        with tempfile.TemporaryDirectory() as root:
+            write_repo(root, [API])
+            path = os.path.join(root, "README.md")
+            text = open(path, encoding="utf-8").read()
+            text = text.replace("Free, no key", "Free, key required")
             open(path, "w", encoding="utf-8").write(text)
             self.assertEqual(validate_apis.main(root), 1)
 
