@@ -5,7 +5,7 @@ Free and legal APIs for Bangladeshi developers - weather, prayer times, cricket,
 [![License: MIT](https://img.shields.io/github/license/istiakrahman15/bangladesh-free-apis?style=flat-square&color=yellow)](LICENSE)
 [![GitHub Stars](https://img.shields.io/github/stars/istiakrahman15/bangladesh-free-apis?style=flat-square&logo=github)](https://github.com/istiakrahman15/bangladesh-free-apis/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/istiakrahman15/bangladesh-free-apis?style=flat-square&logo=github)](https://github.com/istiakrahman15/bangladesh-free-apis/network/members)
-[![APIs](https://img.shields.io/badge/APIs-213-blue?style=flat-square)](apis.json)
+[![APIs](https://img.shields.io/badge/APIs-219-blue?style=flat-square)](apis.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 [![Last Commit](https://img.shields.io/github/last-commit/istiakrahman15/bangladesh-free-apis?style=flat-square)](https://github.com/istiakrahman15/bangladesh-free-apis/commits/main)
 [![Support Me](https://img.shields.io/badge/Support-Me-FF6B35?style=flat-square&logo=heart&logoColor=white)](https://www.supportkori.com/istiakrahman15)
@@ -149,6 +149,7 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [Open-Meteo Geocoding](https://open-meteo.com/en/docs) | City name to latitude and longitude, no key (turn Dhaka into coordinates for weather) | No | Yes | Yes | Free for non-commercial use |
 | [geoBoundaries API](https://www.geoboundaries.org/api) | Administrative boundary metadata and GeoJSON download links by country and level ADM0 to ADM5 (Bangladesh district map) | No | Yes | Yes | Free, no key, openly licensed layers, check each layer licence |
 | [Nationalize.io API](https://nationalize.io/) | Predicts likely countries of origin for a name with probabilities, statistical only (name statistics tool) | No | Yes | Yes | Free basic use with no key, optional free key raises the monthly name limit |
+| [PostalPincode API](https://api.postalpincode.in) | Indian post offices by PIN code or office name with district, division and state (address form helper) | No | Yes | Yes | Free, no key, community run from India Post data, cache responses |
 
 ## 8. Learning and Books
 
@@ -196,6 +197,7 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [JokeAPI](https://v2.jokeapi.dev) | Programming, pun and misc jokes with categories, safe mode and content filters (fun bot and widget) | No | Yes | Yes | Free, no key, 120 requests per minute |
 | [Chuck Norris API](https://api.chucknorris.io) | Random Chuck Norris jokes with categories and search (fun bot and widget) | No | Yes | Yes | Free, no key |
 | [Fake Store API](https://fakestoreapi.com) | Fake e-commerce REST data: products, categories, carts and users (shop prototype frontend) | No | Yes | Yes | Free, no key (writes are simulated, not persisted) |
+| [Pwned Passwords API](https://haveibeenpwned.com/ProductFAQ) | Check a password against breached passwords by SHA-1 prefix only, so the password never leaves your system (safe signup form) | No | Yes | Unknown | Free, no key, no rate limit for normal auth traffic |
 
 ## 10. Images and Media
 
@@ -214,6 +216,8 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [DiceBear API](https://www.dicebear.com/how-to-use/http-api) | Deterministic SVG avatar generation from a seed string (profile placeholder images) | No | Yes | Unknown | Free, no key for non-commercial use (50 SVG requests per second) |
 | [RoboHash API](https://robohash.org/) | Deterministic robot, monster, cat and human avatar images generated from any text (profile placeholder images) | No | Yes | Yes | Free, no key, artwork is Creative Commons licensed and attribution is requested |
 | [UI Avatars API](https://ui-avatars.com/) | Initials avatar images generated from a name with size, colour and format options (profile placeholder images) | No | Yes | Yes | Free, no key, including commercial use, size 16 to 512 pixels |
+| [Microlink API](https://microlink.io/docs/api/basics/endpoint) | Turn any URL into link preview metadata, screenshot, PDF or structured data (link preview cards) | No | Yes | Yes | Free endpoint with no key and a small daily limit, free key raises it |
+| [QuickChart API](https://www.quickchart.io/documentation/usage/parameters/) | Render Chart.js charts, QR codes and word clouds as PNG or SVG images from a URL (chart images for email and reports) | No | Yes | Yes | Free community tier with no key, rate limited, paid key raises limits |
 
 ## 11. AI and Machine Learning
 
@@ -342,6 +346,7 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [Where the ISS at API](https://wheretheiss.at/w/developer) | Live ISS position, altitude, velocity, footprint and TLE orbital elements (ISS tracker app) | No | Yes | Yes | Free, no key, about 1 request per second |
 | [Solar System OpenData API](https://api.le-systeme-solaire.net/en/) | Planets, dwarf planets, moons, asteroids and comets with physical and orbital data (astronomy learning app) | apiKey | Yes | Unknown | Free token required since 2025, token and access stay free |
 | [CelesTrak GP Data API](https://celestrak.org/NORAD/documentation/gp-data-formats.php) | Current orbital elements for tracked satellites as TLE, JSON, CSV or XML by catalog number, name or group (satellite pass predictor) | No | Yes | Yes | Free, no key, download each dataset once per update, data refreshes about every 2 hours |
+| [WoRMS API](https://marinespecies.org/rest/) | Marine species names, taxonomy, synonyms and distributions from the World Register of Marine Species (marine life app) | No | Yes | Unknown | Free, no key, cite WoRMS and the retrieval date when publishing |
 
 ## 22. Blockchain and Package Registries
 
@@ -367,6 +372,7 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [OpenSky Network](https://opensky-network.org/apidoc/index.html) | Live flight tracking and flight data, non-commercial (flight tracker app) | OAuth | Yes | No | Free, non-commercial only, 400 credits per day anonymous, 4,000 registered |
 | [TheMealDB](https://www.themealdb.com/api.php) | Meal recipes, ingredients and food categories (recipe app) | apiKey | Yes | Yes | Free test key 1 for development and education |
 | [Open Food Facts](https://openfoodfacts.github.io/openfoodfacts-server/api/) | Open food product database with nutrition and ingredients (food scanner app) | No | Yes | Yes | Free, no key, 15 product reads per minute, 10 searches per minute per IP |
+| [DuckDuckGo Instant Answer API](https://api.duckduckgo.com) | Instant answers, abstracts, definitions and related topics for a query as JSON, not full web search results (quick facts widget) | No | Yes | Unknown | Free, no key, no published rate limit, add a t parameter naming your app |
 
 ## 24. Government Open Data and Entertainment
 
