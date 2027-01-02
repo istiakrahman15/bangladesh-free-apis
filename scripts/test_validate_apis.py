@@ -280,5 +280,20 @@ class ValidateApisTest(unittest.TestCase):
             open(path, "w", encoding="utf-8").write(text)
             self.assertEqual(validate_apis.main(root), 1)
 
+    def test_dotdot_path_segment_fails(self):
+        bad = copy.deepcopy(API)
+        bad["url"] = "https://example.com/docs/../admin"
+        self.assertEqual(self.run_validator([bad]), 1)
+
+    def test_encoded_slash_in_url_fails(self):
+        bad = copy.deepcopy(API)
+        bad["url"] = "https://example.com/docs%2fadmin"
+        self.assertEqual(self.run_validator([bad]), 1)
+
+    def test_markdown_link_in_description_fails(self):
+        bad = copy.deepcopy(API)
+        bad["description"] = "Example [click](https://evil.example) data"
+        self.assertEqual(self.run_validator([bad]), 1)
+
 if __name__ == "__main__":
     unittest.main()
