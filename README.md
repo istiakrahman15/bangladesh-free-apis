@@ -5,7 +5,7 @@ Free and legal APIs for Bangladeshi developers - weather, prayer times, cricket,
 [![License: MIT](https://img.shields.io/github/license/istiakrahman15/bangladesh-free-apis?style=flat-square&color=yellow)](LICENSE)
 [![GitHub Stars](https://img.shields.io/github/stars/istiakrahman15/bangladesh-free-apis?style=flat-square&logo=github)](https://github.com/istiakrahman15/bangladesh-free-apis/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/istiakrahman15/bangladesh-free-apis?style=flat-square&logo=github)](https://github.com/istiakrahman15/bangladesh-free-apis/network/members)
-[![APIs](https://img.shields.io/badge/APIs-219-blue?style=flat-square)](apis.json)
+[![APIs](https://img.shields.io/badge/APIs-225-blue?style=flat-square)](apis.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 [![Last Commit](https://img.shields.io/github/last-commit/istiakrahman15/bangladesh-free-apis?style=flat-square)](https://github.com/istiakrahman15/bangladesh-free-apis/commits/main)
 [![Support Me](https://img.shields.io/badge/Support-Me-FF6B35?style=flat-square&logo=heart&logoColor=white)](https://www.supportkori.com/istiakrahman15)
@@ -125,6 +125,8 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [Fixer](https://fixer.io) | Current and historical foreign exchange rates (forex rates app) | apiKey | Yes | Unknown | Free tier after signup, paid plans for more |
 | [SEC EDGAR API](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) | US company filings and financial statement data from the SEC (stock research app) | No | Yes | No | Free, no key (declare a User-Agent with contact email; max 10 requests/second) |
 | [Free Currency Exchange Rates API](https://github.com/fawazahmed0/exchange-api) | Daily exchange rates for 200 plus currencies including crypto and metals as static JSON, any base currency (USD to BDT converter) | No | Yes | Yes | Free, no key, no rate limits stated, daily updates |
+| [Binance Market Data API](https://developers.binance.info/en/docs/products/spot/faqs/market_data_only) | Spot prices, order book depth, klines and 24h tickers from Binance public market data (crypto price app) | No | Yes | Unknown | Free, no key for public market data, IP weight rate limits apply |
+| [Kraken Public API](https://docs.kraken.com/exchange/guides/overview) | Ticker, order book, OHLC and recent trades from Kraken public market data (crypto dashboard) | No | Yes | Unknown | Free, no key for public market data endpoints |
 
 ## 6. News
 
@@ -150,6 +152,8 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [geoBoundaries API](https://www.geoboundaries.org/api) | Administrative boundary metadata and GeoJSON download links by country and level ADM0 to ADM5 (Bangladesh district map) | No | Yes | Yes | Free, no key, openly licensed layers, check each layer licence |
 | [Nationalize.io API](https://nationalize.io/) | Predicts likely countries of origin for a name with probabilities, statistical only (name statistics tool) | No | Yes | Yes | Free basic use with no key, optional free key raises the monthly name limit |
 | [PostalPincode API](https://api.postalpincode.in) | Indian post offices by PIN code or office name with district, division and state (address form helper) | No | Yes | Yes | Free, no key, community run from India Post data, cache responses |
+| [Nager.Date API](https://date.nager.at) | Public holidays by country and year for 200+ countries with regional variations (holiday calendar) | No | Yes | Yes | Free, no key, private and non-profit use, commercial use via sponsorship |
+| [OpenHolidays API](https://www.openholidaysapi.org/en/) | Public and school holidays with regional subdivisions, mostly European countries (school calendar) | No | Yes | Unknown | Free open data, no key, commercial use allowed under ODbL |
 
 ## 8. Learning and Books
 
@@ -198,6 +202,8 @@ Start here if you are building for Bangladesh. These APIs give you divisions, di
 | [Chuck Norris API](https://api.chucknorris.io) | Random Chuck Norris jokes with categories and search (fun bot and widget) | No | Yes | Yes | Free, no key |
 | [Fake Store API](https://fakestoreapi.com) | Fake e-commerce REST data: products, categories, carts and users (shop prototype frontend) | No | Yes | Yes | Free, no key (writes are simulated, not persisted) |
 | [Pwned Passwords API](https://haveibeenpwned.com/ProductFAQ) | Check a password against breached passwords by SHA-1 prefix only, so the password never leaves your system (safe signup form) | No | Yes | Unknown | Free, no key, no rate limit for normal auth traffic |
+| [Stack Exchange API](https://api.stackexchange.com/docs) | Questions, answers, users and tags across Stack Overflow and 170+ Stack Exchange sites (Q and A search app) | No | Yes | Yes | Free, no key for 300 requests per day per IP, free app key raises it to 10000 |
+| [DEV Community API](https://developers.forem.com/api) | Public DEV articles, authors, tags and comments from the Forem platform (developer blog feed) | No | Yes | Yes | Free, public reads need no key, api-key only for writes and own drafts |
 
 ## 10. Images and Media
 
