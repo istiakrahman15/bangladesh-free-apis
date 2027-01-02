@@ -2408,9 +2408,75 @@
       "https": true,
       "name": "WoRMS API",
       "url": "https://marinespecies.org/rest/"
+    },
+    {
+      "auth": "No",
+      "bangladesh_relevant": false,
+      "category": "Development and Testing",
+      "cors": "Yes",
+      "description": "Questions, answers, users and tags across Stack Overflow and 170+ Stack Exchange sites (Q and A search app)",
+      "free_tier": "Free, no key for 300 requests per day per IP, free app key raises it to 10000",
+      "https": true,
+      "name": "Stack Exchange API",
+      "url": "https://api.stackexchange.com/docs"
+    },
+    {
+      "auth": "No",
+      "bangladesh_relevant": false,
+      "category": "Development and Testing",
+      "cors": "Yes",
+      "description": "Public DEV articles, authors, tags and comments from the Forem platform (developer blog feed)",
+      "free_tier": "Free, public reads need no key, api-key only for writes and own drafts",
+      "https": true,
+      "name": "DEV Community API",
+      "url": "https://developers.forem.com/api"
+    },
+    {
+      "auth": "No",
+      "bangladesh_relevant": true,
+      "category": "Geography and Countries",
+      "cors": "Yes",
+      "description": "Public holidays by country and year for 200+ countries with regional variations (holiday calendar)",
+      "free_tier": "Free, no key, private and non-profit use, commercial use via sponsorship",
+      "https": true,
+      "name": "Nager.Date API",
+      "url": "https://date.nager.at"
+    },
+    {
+      "auth": "No",
+      "bangladesh_relevant": false,
+      "category": "Geography and Countries",
+      "cors": "Unknown",
+      "description": "Public and school holidays with regional subdivisions, mostly European countries (school calendar)",
+      "free_tier": "Free open data, no key, commercial use allowed under ODbL",
+      "https": true,
+      "name": "OpenHolidays API",
+      "url": "https://www.openholidaysapi.org/en/"
+    },
+    {
+      "auth": "No",
+      "bangladesh_relevant": false,
+      "category": "Currency and Finance",
+      "cors": "Unknown",
+      "description": "Spot prices, order book depth, klines and 24h tickers from Binance public market data (crypto price app)",
+      "free_tier": "Free, no key for public market data, IP weight rate limits apply",
+      "https": true,
+      "name": "Binance Market Data API",
+      "url": "https://developers.binance.info/en/docs/products/spot/faqs/market_data_only"
+    },
+    {
+      "auth": "No",
+      "bangladesh_relevant": false,
+      "category": "Currency and Finance",
+      "cors": "Unknown",
+      "description": "Ticker, order book, OHLC and recent trades from Kraken public market data (crypto dashboard)",
+      "free_tier": "Free, no key for public market data endpoints",
+      "https": true,
+      "name": "Kraken Public API",
+      "url": "https://docs.kraken.com/exchange/guides/overview"
     }
   ],
   "description": "Free and legal APIs for Bangladeshi developers - weather, prayer times, cricket, football, currency, news, geography, education and more. No key needed for many, free tier for the rest.",
   "name": "bangladesh-free-apis",
-  "total": 219
+  "total": 225
 }
