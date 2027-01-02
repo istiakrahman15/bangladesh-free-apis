@@ -26,6 +26,10 @@ Checks:
   the CORS and free-tier columns and breaks the rendered table), and
   every cell matches apis.json (description, auth, https, cors and
   free tier), so the README cannot silently drift from the data
+- urls have no dot-dot path segment or percent-encoded slash or
+  backslash (either can point a docs link somewhere other than where
+  it reads), and text fields contain no markdown link syntax, which
+  would inject a second link into the README table cell
 
 Usage: python3 scripts/validate_apis.py [repo-root]
 """
@@ -124,6 +128,14 @@ def main(root=ROOT):
             errors.append(f"{name}: url contains a query string: {url}")
         if "//" in parsed.path:
             errors.append(f"{name}: url path contains a double slash: {url}")
+        if ".." in parsed.path.split("/"):
+            errors.append(f"{name}: url path contains a dot-dot segment: {url}")
+        if any(enc in url.lower() for enc in ("%2f", "%5c")):
+            errors.append(f"{name}: url contains an encoded slash: {url}")
+        for field in ("description", "free_tier"):
+            value = api.get(field)
+            if isinstance(value, str) and "](" in value:
+                errors.append(f"{name}: {field} contains markdown link syntax")
         if api.get("auth") not in AUTH_VALUES:
             errors.append(f"{name}: auth {api.get('auth')!r} not in {sorted(AUTH_VALUES)}")
         if api.get("cors") not in CORS_VALUES:
